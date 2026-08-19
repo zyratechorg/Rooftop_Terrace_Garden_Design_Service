@@ -1,0 +1,75 @@
+/* ==========================================================================
+   VERDANT TERRACE — RTL SPECIFIC OVERRIDES
+   ========================================================================== */
+
+[dir="rtl"] {
+  text-align: right;
+}
+
+/* Drawer slides from LEFT in RTL */
+[dir="rtl"] .mobile-drawer {
+  right: auto;
+  left: 0;
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] .mobile-drawer-overlay.active .mobile-drawer {
+  transform: translateX(0);
+}
+
+/* Back to Top button in bottom-left for RTL */
+[dir="rtl"] .back-to-top-btn {
+  right: auto;
+  left: 30px;
+}
+
+/* Before / After Badges placement flip */
+[dir="rtl"] .ba-badge-before {
+  left: auto;
+  right: 20px;
+}
+[dir="rtl"] .ba-badge-after {
+  right: auto;
+  left: 20px;
+}
+
+/* Service row direction adjustment */
+[dir="rtl"] .service-row:nth-child(even) {
+  direction: ltr;
+}
+[dir="rtl"] .service-row:nth-child(even) .service-content {
+  direction: rtl;
+}
+
+/* Arrow flip for RTL buttons */
+[dir="rtl"] .btn svg,
+[dir="rtl"] .nav-link svg {
+  transform: scaleX(-1);
+}
+
+/* RTL Alignment for Section Header Split & Garden Styles Horizontal Scroll */
+[dir="rtl"] .section-header-split {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+@media (max-width: 992px) {
+  [dir="rtl"] .section-header-split {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+[dir="rtl"] .horizontal-scroll-container {
+  direction: rtl;
+}
+
+[dir="rtl"] .style-panel {
+  scroll-snap-align: end;
+  text-align: right;
+}
+
+[dir="rtl"] .style-panel-overlay {
+  align-items: flex-end;
+  text-align: right;
+}

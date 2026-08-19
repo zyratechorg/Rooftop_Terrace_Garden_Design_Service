@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verdant Terrace — Luxury Rooftop Landscape Architecture</title>
+  <meta name="description" content="Transforming concrete rooftops into living architectural sanctuaries. Premier rooftop garden design, smart irrigation, and luxury landscape studio.">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Verdant Terrace — Living Architecture">
+  <meta property="og:description" content="Award-winning rooftop & terrace landscape architecture studio.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- CSS Dependencies -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Structured Data JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LandscapeArchitect",
+    "name": "Verdant Terrace",
+    "image": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+    "description": "Rooftop and terrace landscape architecture and design services.",
+    "priceRange": "$$$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- GLOBAL SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg>
+        <span>VERDANT</span>
+      </a>
+
+      <!-- Desktop Menu (>1024px) -->
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="home2.html" class="nav-link">Home 2</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="garden-styles.html" class="nav-link">Garden Styles</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+
+      <!-- Desktop Right Actions -->
+      <div class="header-actions">
+        <button class="icon-btn rtl-toggle-btn desktop-only" title="Toggle RTL" aria-label="Toggle RTL">
+          <i data-lucide="arrow-left-right"></i>
+        </button>
+        <button class="icon-btn theme-toggle-btn desktop-only" title="Toggle Theme" aria-label="Toggle Theme">
+          <i data-lucide="sun"></i>
+        </button>
+        <a href="login.html" class="btn btn-secondary desktop-only" style="height: 40px; padding: 0 16px; font-size: 0.8rem;">Login</a>
+
+        <!-- Hamburger strictly <= 1024px -->
+        <button class="hamburger-btn" aria-label="Open Navigation Drawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER (<=1024PX) -->
+  <div class="mobile-drawer-overlay">
+    <div class="mobile-drawer">
+      <div class="drawer-header">
+        <a href="index.html" class="brand-logo">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg>
+          <span>VERDANT</span>
+        </a>
+        <button class="icon-btn drawer-close-btn" aria-label="Close Drawer">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <nav class="drawer-nav">
+        <a href="index.html" class="drawer-nav-link active">Home <i data-lucide="chevron-right"></i></a>
+        <a href="home2.html" class="drawer-nav-link">Home 2 <i data-lucide="chevron-right"></i></a>
+        <a href="services.html" class="drawer-nav-link">Services <i data-lucide="chevron-right"></i></a>
+        <a href="garden-styles.html" class="drawer-nav-link">Garden Styles <i data-lucide="chevron-right"></i></a>
+        <a href="projects.html" class="drawer-nav-link">Projects <i data-lucide="chevron-right"></i></a>
+        <a href="blog.html" class="drawer-nav-link">Blog <i data-lucide="chevron-right"></i></a>
+        <a href="contact.html" class="drawer-nav-link">Contact <i data-lucide="chevron-right"></i></a>
+        <a href="login.html" class="btn btn-secondary" style="margin-top: 8px; justify-content: center;">LOGIN</a>
+      </nav>
+      <div class="drawer-footer">
+        <div class="drawer-tools">
+          <button class="icon-btn theme-toggle-btn" title="Toggle Theme"><i data-lucide="sun"></i></button>
+          <button class="icon-btn rtl-toggle-btn" title="Toggle RTL"><i data-lucide="arrow-left-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="hero-bg-media">
+        <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1920&q=80" alt="Luxury Architectural Rooftop Garden Design" loading="eager">
+      </div>
+      <div class="hero-gradient-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="hero-grid">
+          <div>
+            <span class="subheading text-sand">Living Architecture Studio</span>
+            <h1 class="heading-xl hero-title-group" style="color: #F1F4EA; margin-bottom: var(--space-md);">
+              <span class="hero-title-word">WE</span>
+              <span class="hero-title-word">GROW</span><br>
+              <span class="hero-title-word">ABOVE THE</span>
+              <span class="hero-title-word text-sand">CITY.</span>
+            </h1>
+            <p class="body-lead" style="color: #B5C7BB; margin-bottom: var(--space-xl); max-width: 540px;">
+              Transforming barren concrete roofs into lush, self-sustaining architectural sanctuaries. Engineered for wind, light, and elevated living.
+            </p>
+            <div class="hero-cta-group">
+              <a href="contact.html" class="btn btn-primary">
+                <span>BOOK A FREE SITE VISIT</span>
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+              <a href="projects.html" class="btn btn-secondary hero-btn-secondary">
+                <span>EXPLORE OUR GARDENS</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Floating Glass Card (Compact Non-Overlapping Card) -->
+          <div>
+            <div class="floating-glass-card hero-featured-card">
+              <!-- Card Header Top Bar -->
+              <div class="hero-card-top">
+                <span class="badge badge-gold">
+                  <span class="live-dot"></span>
+                  FEATURED PROJECT
+                </span>
+                <span class="hero-card-location">
+                  <i data-lucide="map-pin"></i>
+                  <span>Chennai</span>
+                </span>
+              </div>
+
+              <!-- Title & Subtitle -->
+              <div class="hero-card-header">
+                <h3 class="hero-card-title">SKY GARDEN RESIDENCE</h3>
+                <p class="hero-card-sub">Chennai Sky Sanctuary</p>
+              </div>
+
+              <!-- Compact Spec Tiles Grid -->
+              <div class="hero-card-spec-grid">
+                <div class="spec-tile">
+                  <i data-lucide="maximize-2"></i>
+                  <div class="spec-meta">
+                    <span class="spec-label">AREA</span>
+                    <strong class="spec-value">2,400 SQ FT</strong>
+                  </div>
+                </div>
+
+                <div class="spec-tile">
+                  <i data-lucide="leaf"></i>
+                  <div class="spec-meta">
+                    <span class="spec-label">STYLE</span>
+                    <strong class="spec-value">TROPICAL MODERN</strong>
+                  </div>
+                </div>
+
+                <div class="spec-tile">
+                  <i data-lucide="droplets"></i>
+                  <div class="spec-meta">
+                    <span class="spec-label">IRRIGATION</span>
+                    <strong class="spec-value">SMART DRIP SENSORS</strong>
+                  </div>
+                </div>
+
+                <div class="spec-tile">
+                  <i data-lucide="calendar"></i>
+                  <div class="spec-meta">
+                    <span class="spec-label">COMPLETION</span>
+                    <strong class="spec-value">JUNE 2026</strong>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Card Action Footer Link -->
+              <a href="projects.html" class="hero-card-footer-btn">
+                <span>EXPLORE SHOWCASE</span>
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: BEFORE / AFTER TRANSFORMATION -->
+    <section class="section-before-after">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto var(--space-2xl) auto;">
+          <span class="subheading">ROOFTOP METAMORPHOSIS</span>
+          <h2 class="heading-lg">“AN EMPTY TERRACE IS NOT EMPTY SPACE.”</h2>
+          <p class="body-lead" style="margin-top: var(--space-sm);">
+            Drag the transformation slider below to witness how structural engineering, native flora, and ambient lighting convert stark concrete slabs into thriving sanctuaries.
+          </p>
+        </div>
+
+        <div class="before-after-wrapper">
+          <div class="ba-image-layer ba-before-layer">
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=80" alt="Bare Concrete Terrace Before Renovation">
+            <div class="ba-badge ba-badge-before">BEFORE — BARE CONCRETE</div>
+          </div>
+          <div class="ba-image-layer ba-after-layer">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80" alt="Luxury Finished Rooftop Landscape After Design">
+            <div class="ba-badge ba-badge-after">AFTER — LIVING SANCTUARY</div>
+          </div>
+          <div class="ba-slider-handle">
+            <div class="ba-handle-button">
+              <i data-lucide="chevrons-left-right"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: SPATIAL BENTO GARDEN SYSTEM -->
+    <section class="section-garden-system">
+      <div class="container">
+        <div class="section-header">
+          <span class="subheading">OUR ARCHITECTURAL CORE</span>
+          <h2 class="heading-lg">OUR GARDEN SYSTEM</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: Design -->
+          <div class="bento-card bento-card-lg">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80" alt="Landscape Architecture Design Drafting" class="bento-card-bg-img">
+            <div class="bento-icon-wrapper"><i data-lucide="compass"></i></div>
+            <h3 class="heading-md" style="margin-bottom: var(--space-xs);">01. DESIGN & STRUCTURE</h3>
+            <p class="body-lead" style="max-width: 500px;">
+              Custom landscape architecture engineered for rooftop structural weight limits, micro-wind corridors, and waterproof membrane integrity.
+            </p>
+          </div>
+
+          <!-- Card 2: Plants -->
+          <div class="bento-card bento-card-sm">
+            <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=800&q=80" alt="Botanical Plant Selection" class="bento-card-bg-img">
+            <div class="bento-icon-wrapper"><i data-lucide="leaf"></i></div>
+            <h3 class="heading-sm" style="margin-bottom: var(--space-xs);">02. NATIVE BOTANICALS</h3>
+            <p class="body-sm">Climate-resilient foliage carefully acclimated for rooftop sun exposure.</p>
+          </div>
+
+          <!-- Card 3: Water -->
+          <div class="bento-card bento-card-third">
+            <img src="https://bluestem.ca/wp-content/uploads/2025/06/smart-irrigation-systems-garden-care.jpeg" alt="Smart Drip Irrigation System" class="bento-card-bg-img">
+            <div class="bento-icon-wrapper"><i data-lucide="droplets"></i></div>
+            <h3 class="heading-sm" style="margin-bottom: var(--space-xs);">03. SMART WATER</h3>
+            <p class="body-sm">Weather-synced micro-drip networks that conserve 65% water.</p>
+          </div>
+
+          <!-- Card 4: Light -->
+          <div class="bento-card bento-card-third">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80" alt="Ambient Garden Lighting" class="bento-card-bg-img">
+            <div class="bento-icon-wrapper"><i data-lucide="sun-medium"></i></div>
+            <h3 class="heading-sm" style="margin-bottom: var(--space-xs);">04. NIGHTSCAPE LIGHTING</h3>
+            <p class="body-sm">Low-voltage architectural illumination sculpting botanical silhouettes at dusk.</p>
+          </div>
+
+          <!-- Card 5: Living -->
+          <div class="bento-card bento-card-third">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80" alt="Outdoor Deck Seating & Pergola" class="bento-card-bg-img">
+            <div class="bento-icon-wrapper"><i data-lucide="armchair"></i></div>
+            <h3 class="heading-sm" style="margin-bottom: var(--space-xs);">05. OUTDOOR LIFESTYLE</h3>
+            <p class="body-sm">Bespoke pergolas, fire lounges, and teak decking tailored for elevated entertaining.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04: HORIZONTAL SCROLL GARDEN STYLES -->
+    <section class="section-garden-styles">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="subheading">DESIGN CURATION</span>
+            <h2 class="heading-lg">GARDEN STYLES</h2>
+          </div>
+          <p class="body-sm" style="max-width: 300px;">Scroll horizontally to explore our signature architectural aesthetic directions.</p>
+        </div>
+
+        <div class="horizontal-scroll-container">
+          <div class="style-panel">
+            <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80" alt="Zen Terrace Garden Style" class="style-panel-img">
+            <div class="style-panel-overlay">
+              <span class="badge">STYLE 01</span>
+              <h3 class="heading-md">ZEN SANCTUARY</h3>
+              <p class="body-sm">Minimalist gravel, bamboo screens, and tranquil basalt water features.</p>
+            </div>
+          </div>
+
+          <div class="style-panel">
+            <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=800&q=80" alt="Tropical Modern Garden Style" class="style-panel-img">
+            <div class="style-panel-overlay">
+              <span class="badge">STYLE 02</span>
+              <h3 class="heading-md">TROPICAL HAVEN</h3>
+              <p class="body-sm">Dense broadleaf foliage, monstera arrays, and lush vertical green walls.</p>
+            </div>
+          </div>
+
+          <div class="style-panel">
+            <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80" alt="Modern Architectural Garden Style" class="style-panel-img">
+            <div class="style-panel-overlay">
+              <span class="badge">STYLE 03</span>
+              <h3 class="heading-md">MODERN MINIMAL</h3>
+              <p class="body-sm">Geometric concrete planters, ornamental grasses, and clean architectural lines.</p>
+            </div>
+          </div>
+
+          <div class="style-panel">
+            <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=800&q=80" alt="Urban Edible Kitchen Garden Style" class="style-panel-img">
+            <div class="style-panel-overlay">
+              <span class="badge">STYLE 04</span>
+              <h3 class="heading-md">URBAN EDIBLE</h3>
+              <p class="body-sm">Raised herb beds, dwarf fruit trees, and organic rooftop produce cultivation.</p>
+            </div>
+          </div>
+
+          <div class="style-panel">
+            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80" alt="Luxury Sky Penthouse Terrace Style" class="style-panel-img">
+            <div class="style-panel-overlay">
+              <span class="badge">STYLE 05</span>
+              <h3 class="heading-md">LUXURY SKY DECK</h3>
+              <p class="body-sm">Pergola shaded lounge, infinity plunge pools, and fire-pit social hubs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: PLANT LIBRARY CATALOG -->
+    <section class="section-plant-library">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: var(--space-xl);">
+          <span class="subheading">HORTICULTURAL CATALOG</span>
+          <h2 class="heading-lg">THE PLANT LIBRARY</h2>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+          <button class="filter-btn plant-filter-btn active" data-filter="all">All Species</button>
+          <button class="filter-btn plant-filter-btn" data-filter="tropical">Tropical</button>
+          <button class="filter-btn plant-filter-btn" data-filter="low-maintenance">Low Maintenance</button>
+          <button class="filter-btn plant-filter-btn" data-filter="shade">Shade Friendly</button>
+          <button class="filter-btn plant-filter-btn" data-filter="fragrant">Fragrant</button>
+          <button class="filter-btn plant-filter-btn" data-filter="edible">Edible</button>
+        </div>
+
+        <div class="plant-grid">
+          <!-- Plant 1 -->
+          <div class="plant-card" data-category="tropical">
+            <div class="plant-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&w=600&q=80" alt="Fiddle Leaf Fig">
+            </div>
+            <div style="padding: var(--space-md);">
+              <span class="badge">TROPICAL</span>
+              <h4 class="heading-sm" style="margin: 6px 0;">Fiddle Leaf Fig</h4>
+              <p class="body-sm">Ficus Lyrata</p>
+            </div>
+            <div class="plant-card-specs">
+              <div><strong>SUN:</strong> Full Direct</div>
+              <div><strong>WATER:</strong> Moderate</div>
+              <div><strong>CARE:</strong> Low</div>
+              <div><strong>LOC:</strong> Terrace Perimeter</div>
+            </div>
+          </div>
+
+          <!-- Plant 2 -->
+          <div class="plant-card" data-category="low-maintenance">
+            <div class="plant-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1592150621744-aca64f48394a?auto=format&fit=crop&w=600&q=80" alt="Areca Palm">
+            </div>
+            <div style="padding: var(--space-md);">
+              <span class="badge">LOW MAINTENANCE</span>
+              <h4 class="heading-sm" style="margin: 6px 0;">Areca Palm</h4>
+              <p class="body-sm">Dypsis Lutescens</p>
+            </div>
+            <div class="plant-card-specs">
+              <div><strong>SUN:</strong> Partial Sun</div>
+              <div><strong>WATER:</strong> Weekly</div>
+              <div><strong>CARE:</strong> Minimal</div>
+              <div><strong>LOC:</strong> Screen Hedge</div>
+            </div>
+          </div>
+
+          <!-- Plant 3 -->
+          <div class="plant-card" data-category="fragrant">
+            <div class="plant-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1520412099551-62b6bafeb5bb?auto=format&fit=crop&w=600&q=80" alt="Bougainvillea Climber">
+            </div>
+            <div style="padding: var(--space-md);">
+              <span class="badge">FRAGRANT</span>
+              <h4 class="heading-sm" style="margin: 6px 0;">Bougainvillea</h4>
+              <p class="body-sm">Spectabilis</p>
+            </div>
+            <div class="plant-card-specs">
+              <div><strong>SUN:</strong> Intense Sun</div>
+              <div><strong>WATER:</strong> Low</div>
+              <div><strong>CARE:</strong> Easy</div>
+              <div><strong>LOC:</strong> Trellis Arch</div>
+            </div>
+          </div>
+
+          <!-- Plant 4 -->
+          <div class="plant-card" data-category="shade">
+            <div class="plant-img-wrapper">
+              <img src="https://m.media-amazon.com/images/I/818CAvsi6-L._AC_SL1500_.jpg" alt="Snake Plant Sansevieria">
+            </div>
+            <div style="padding: var(--space-md);">
+              <span class="badge">SHADE FRIENDLY</span>
+              <h4 class="heading-sm" style="margin: 6px 0;">Snake Plant</h4>
+              <p class="body-sm">Sansevieria</p>
+            </div>
+            <div class="plant-card-specs">
+              <div><strong>SUN:</strong> Shade / Indirect</div>
+              <div><strong>WATER:</strong> Bi-weekly</div>
+              <div><strong>CARE:</strong> Zero</div>
+              <div><strong>LOC:</strong> Pergola Corner</div>
+            </div>
+          </div>
+
+          <!-- Plant 5 -->
+          <div class="plant-card" data-category="edible">
+            <div class="plant-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=600&q=80" alt="Rosemary Culinary Herb">
+            </div>
+            <div style="padding: var(--space-md);">
+              <span class="badge">EDIBLE</span>
+              <h4 class="heading-sm" style="margin: 6px 0;">Rosemary</h4>
+              <p class="body-sm">Salvia Rosmarinus</p>
+            </div>
+            <div class="plant-card-specs">
+              <div><strong>SUN:</strong> Full Sun</div>
+              <div><strong>WATER:</strong> Moderate</div>
+              <div><strong>CARE:</strong> Easy</div>
+              <div><strong>LOC:</strong> Kitchen Bed</div>
+            </div>
+          </div>
+
+          <!-- Plant 6 -->
+          <div class="plant-card" data-category="tropical">
+            <div class="plant-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=600&q=80" alt="Monstera Deliciosa">
+            </div>
+            <div style="padding: var(--space-md);">
+              <span class="badge">TROPICAL</span>
+              <h4 class="heading-sm" style="margin: 6px 0;">Monstera</h4>
+              <p class="body-sm">Monstera Deliciosa</p>
+            </div>
+            <div class="plant-card-specs">
+              <div><strong>SUN:</strong> Indirect Light</div>
+              <div><strong>WATER:</strong> Regular</div>
+              <div><strong>CARE:</strong> Low</div>
+              <div><strong>LOC:</strong> Shaded Lounge</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06: IRRIGATION LAB ANIMATED DIAGRAM -->
+    <section class="section-irrigation-lab">
+      <div class="container">
+        <div style="text-align: center; max-width: 700px; margin: 0 auto;">
+          <span class="subheading">ENGINEERING INTEGRITY</span>
+          <h2 class="heading-lg">IRRIGATION LAB</h2>
+          <p class="body-lead" style="margin-top: var(--space-xs);">
+            Click each node in our architectural flow diagram to see how automated micro-drip networks protect plants while saving water.
+          </p>
+        </div>
+
+        <div class="diagram-container">
+          <div class="diagram-flow">
+            <div class="diagram-node active" data-node="source">
+              <div class="node-icon"><i data-lucide="waves"></i></div>
+              <h4 class="heading-sm">Water Source</h4>
+            </div>
+            <div class="node-connector"></div>
+
+            <div class="diagram-node" data-node="pipe">
+              <div class="node-icon"><i data-lucide="filter"></i></div>
+              <h4 class="heading-sm">Main Filter</h4>
+            </div>
+            <div class="node-connector"></div>
+
+            <div class="diagram-node" data-node="dist">
+              <div class="node-icon"><i data-lucide="cpu"></i></div>
+              <h4 class="heading-sm">Smart Solenoid</h4>
+            </div>
+            <div class="node-connector"></div>
+
+            <div class="diagram-node" data-node="drip">
+              <div class="node-icon"><i data-lucide="split"></i></div>
+              <h4 class="heading-sm">Drip Lines</h4>
+            </div>
+            <div class="node-connector"></div>
+
+            <div class="diagram-node" data-node="zones">
+              <div class="node-icon"><i data-lucide="flower-2"></i></div>
+              <h4 class="heading-sm">Plant Zones</h4>
+            </div>
+          </div>
+
+          <!-- Dynamic Node Info Box -->
+          <div style="margin-top: var(--space-xl); padding: var(--space-md); background-color: rgba(216, 185, 130, 0.1); border-radius: var(--radius-md); border-left: 4px solid var(--color-accent);">
+            <h4 class="heading-sm" id="diagram-detail-title">01. Main Water Source</h4>
+            <p class="body-lead" id="diagram-detail-desc" style="font-size: 1rem; margin-top: 4px;">
+              Connects to municipal line or harvested rainwater storage tanks with automated pressure control.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: PROJECT STORIES -->
+    <section style="padding: var(--space-3xl) 0;">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="subheading">PORTFOLIO SHOWCASE</span>
+            <h2 class="heading-lg">PROJECT STORIES</h2>
+          </div>
+          <a href="projects.html" class="btn btn-underline">VIEW ALL PROJECTS</a>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1000&q=80" alt="Sky Garden Chennai Project">
+            <div class="project-info-overlay">
+              <span class="badge">CHENNAI</span>
+              <h3 class="heading-md">SKY GARDEN</h3>
+              <p class="body-sm" style="color: var(--color-accent);">1,800 SQ FT · TROPICAL SANCTUARY</p>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" alt="Urban Oasis Bengaluru Project">
+            <div class="project-info-overlay">
+              <span class="badge">BENGALURU</span>
+              <h3 class="heading-md">URBAN OASIS</h3>
+              <p class="body-sm" style="color: var(--color-accent);">2,400 SQ FT · MODERN DECK</p>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=80" alt="Private Terrace Hyderabad Project">
+            <div class="project-info-overlay">
+              <span class="badge">HYDERABAD</span>
+              <h3 class="heading-md">PRIVATE TERRACE</h3>
+              <p class="body-sm" style="color: var(--color-accent);">1,200 SQ FT · ZEN MINIMALIST</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08: TESTIMONIAL EXPERIENCE -->
+    <section style="padding: var(--space-3xl) 0; background-color: var(--bg-surface-elevated);">
+      <div class="container" style="max-width: 900px;">
+        <div class="testimonial-card">
+          <i data-lucide="quote" style="width: 48px; height: 48px; color: var(--color-accent); margin-bottom: var(--space-md);"></i>
+          <p class="testimonial-quote">
+            “Verdant Terrace completely re-imagined our penthouse roof. What used to be a hot bare concrete slab is now our family’s favorite sanctuary in the sky.”
+          </p>
+          <div style="display: flex; align-items: center; gap: var(--space-md);">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Vikram Malhotra Client" style="width: 60px; height: 60px; border-radius: 50%; object-fit: cover;">
+            <div>
+              <h4 class="heading-sm">Vikram Malhotra</h4>
+              <p class="body-sm">Villa Owner · Sky Garden Chennai</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA DARK SECTION -->
+    <section style="padding: var(--space-4xl) 0; background-color: #08140E; color: #F1F4EA; text-align: center; position: relative; overflow: hidden;">
+      <div class="container" style="position: relative; z-index: 2; max-width: 800px;">
+        <span class="subheading text-sand">BEGIN YOUR TRANSFORMATION</span>
+        <h2 class="heading-xl" style="margin: var(--space-md) 0;">LET'S FIND OUT WHAT YOUR ROOFTOP CAN BECOME.</h2>
+        <p class="body-lead" style="color: #B5C7BB; margin-bottom: var(--space-xl);">
+          Schedule a comprehensive site visit with our senior landscape architects today.
+        </p>
+        <a href="contact.html" class="btn btn-primary">
+          <span>BOOK A FREE SITE VISIT</span>
+          <i data-lucide="calendar"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- GLOBAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div>
+          <a href="index.html" class="brand-logo" style="color: #F1F4EA; margin-bottom: var(--space-md);">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg>
+            <span>VERDANT</span>
+          </a>
+          <p class="body-sm" style="color: #B5C7BB; max-width: 280px;">
+            Premier rooftop & terrace landscape architecture studio transforming concrete into living architecture.
+          </p>
+                    <div style="display: flex; gap: 12px; margin-top: 24px;">
+            <a href="#" class="footer-social-link" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+            <a href="#" class="footer-social-link" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#" class="footer-social-link" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg></a>
+          </div>
+        </div>
+
+        <!-- Explore -->
+        <div>
+          <h4 class="footer-title">Explore</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="home2.html">Home 2</a>
+            <a href="services.html">Services</a>
+            <a href="garden-styles.html">Garden Styles</a>
+            <a href="projects.html">Projects</a>
+            <a href="blog.html">Blog</a>
+          </div>
+        </div>
+
+        <!-- Company -->
+        <div>
+          <h4 class="footer-title">Company</h4>
+          <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="coming-soon.html">Coming Soon</a>
+            <a href="404.html">404 Page</a>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="footer-title">Services</h4>
+          <div class="footer-links">
+            <a href="services.html">Rooftop Design</a>
+            <a href="services.html">Terrace Design</a>
+            <a href="services.html">Plant Selection</a>
+            <a href="services.html">Smart Irrigation</a>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="footer-title">Contact</h4>
+          <p class="body-sm" style="color: #B5C7BB; margin-bottom: 8px;">+91 98765 43210</p>
+          <p class="body-sm" style="color: #B5C7BB; margin-bottom: 8px;">hello@verdantterrace.com</p>
+          <p class="body-sm" style="color: #B5C7BB;">Chennai · Bengaluru · Hyderabad</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Verdant Terrace. All rights reserved. Living Architecture.</p>
+        <div style="display: flex; gap: var(--space-md);">
+          <a href="#" style="color: #748A7D;"><i data-lucide="instagram"></i></a>
+          <a href="#" style="color: #748A7D;"><i data-lucide="linkedin"></i></a>
+          <a href="#" style="color: #748A7D;"><i data-lucide="facebook"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Top Button with Circular Progress -->
+    <button class="back-to-top-btn" aria-label="Back to Top">
+      <svg class="progress-circle" viewBox="0 0 50 50">
+        <circle cx="25" cy="25" r="23"></circle>
+      </svg>
+      <i data-lucide="arrow-up" style="position: relative; z-index: 2; width: 20px; height: 20px;"></i>
+    </button>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
+
