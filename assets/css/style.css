@@ -533,33 +533,62 @@ ul, ol {
   justify-content: center;
   gap: 6px;
   border-radius: var(--radius-sm);
-  border: 1px solid var(--border-color);
+  border: 1px solid rgba(241, 244, 234, 0.25);
+  background-color: transparent;
+  cursor: pointer;
   z-index: 1002;
-  background-color: var(--bg-surface);
-}
-
-.site-header.scrolled .hamburger-btn {
-  border-color: var(--border-color);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .hamburger-btn span {
   width: 22px;
   height: 2px;
-  background-color: var(--text-primary);
+  background-color: #F1F4EA;
   transition: transform var(--transition-fast), opacity var(--transition-fast), background-color var(--transition-fast);
 }
 
-/* In dark mode, keep the lines light */
-[data-theme="dark"] .hamburger-btn span {
-  background-color: #F1F4EA;
+.hamburger-btn:hover {
+  border-color: var(--color-accent);
 }
+
+.hamburger-btn:hover span {
+  background-color: var(--color-accent);
+}
+
+.site-header.scrolled .hamburger-btn {
+  border-color: var(--border-color);
+  background-color: var(--bg-surface);
+}
+
+.site-header.scrolled .hamburger-btn span {
+  background-color: var(--text-primary);
+}
+
+.site-header.scrolled .hamburger-btn:hover {
+  border-color: var(--color-accent);
+}
+
+.site-header.scrolled .hamburger-btn:hover span {
+  background-color: var(--color-accent);
+}
+
+/* In dark mode, keep the lines light */
 [data-theme="dark"] .hamburger-btn {
   border-color: rgba(241, 244, 234, 0.3);
   background-color: transparent;
 }
 
-.site-header.scrolled .hamburger-btn span {
-  background-color: var(--text-primary);
+[data-theme="dark"] .hamburger-btn span {
+  background-color: #F1F4EA;
+}
+
+[data-theme="dark"] .site-header.scrolled .hamburger-btn {
+  border-color: var(--border-color);
+  background-color: var(--bg-surface-elevated);
+}
+
+[data-theme="dark"] .site-header.scrolled .hamburger-btn span {
+  background-color: #F1F4EA;
 }
 
 /* --------------------------------------------------------------------------
@@ -622,6 +651,49 @@ ul, ol {
   border-bottom: 1px solid var(--border-color);
 }
 
+.drawer-header .brand-logo {
+  color: var(--text-primary);
+}
+
+.drawer-header .brand-logo svg {
+  color: var(--color-accent);
+}
+
+/* Drawer Icon Buttons (Close, Theme Toggle, RTL Toggle) - High Contrast in Light & Dark Mode */
+.mobile-drawer .icon-btn {
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface-elevated);
+}
+
+.mobile-drawer .icon-btn svg,
+.mobile-drawer .icon-btn i {
+  color: currentColor;
+  stroke: currentColor;
+}
+
+.mobile-drawer .icon-btn:hover {
+  background-color: var(--color-accent);
+  color: #173B2A;
+  border-color: var(--color-accent);
+}
+
+[data-theme="dark"] .drawer-header .brand-logo {
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .mobile-drawer .icon-btn {
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-surface-elevated);
+}
+
+[data-theme="dark"] .mobile-drawer .icon-btn:hover {
+  background-color: var(--color-accent);
+  color: #08140E;
+  border-color: var(--color-accent);
+}
+
 .drawer-nav {
   display: flex;
   flex-direction: column;
@@ -635,11 +707,29 @@ ul, ol {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  transition: color var(--transition-fast);
 }
 
+.drawer-nav-link i,
+.drawer-nav-link svg {
+  width: 20px;
+  height: 20px;
+  color: var(--text-muted);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.drawer-nav-link:hover,
 .drawer-nav-link.active {
   color: var(--color-accent);
   font-weight: 600;
+}
+
+.drawer-nav-link:hover i,
+.drawer-nav-link:hover svg,
+.drawer-nav-link.active i,
+.drawer-nav-link.active svg {
+  color: var(--color-accent);
+  transform: translateX(4px);
 }
 
 .drawer-footer {

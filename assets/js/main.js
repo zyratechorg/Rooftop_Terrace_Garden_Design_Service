@@ -41,8 +41,21 @@ function initThemeEngine() {
   function applyTheme(theme) {
     if (theme === 'dark') {
       document.documentElement.setAttribute('data-theme', 'dark');
+      themeToggles.forEach(btn => {
+        btn.setAttribute('title', 'Switch to Light Mode');
+        btn.setAttribute('aria-label', 'Switch to Light Mode');
+        btn.innerHTML = '<i data-lucide="sun"></i>';
+      });
     } else {
       document.documentElement.removeAttribute('data-theme');
+      themeToggles.forEach(btn => {
+        btn.setAttribute('title', 'Switch to Dark Mode');
+        btn.setAttribute('aria-label', 'Switch to Dark Mode');
+        btn.innerHTML = '<i data-lucide="moon"></i>';
+      });
+    }
+    if (typeof lucide !== 'undefined' && lucide.createIcons) {
+      lucide.createIcons();
     }
   }
 }
