@@ -16,17 +16,18 @@
   <!-- GLOBAL SITE HEADER -->
   <header class="site-header">
     <div class="container header-container">
-      <a href="index.html" class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg><span>VERDANT</span></a>
+      <a href="index.html" class="brand-logo"><img src="assets/images/logo.png" alt="Verdant Terrace Logo" class="brand-logo-img"><span>VERDANT</span></a>
 
       <nav class="nav-menu">
         <a href="index.html" class="nav-link">Home</a>
         <a href="home2.html" class="nav-link">Home 2</a>
+        <a href="about.html" class="nav-link">About</a>
         <a href="services.html" class="nav-link active">Services</a>
         <a href="garden-styles.html" class="nav-link">Garden Styles</a>
         <a href="projects.html" class="nav-link">Projects</a>
         <a href="blog.html" class="nav-link">Blog</a>
         <a href="contact.html" class="nav-link">Contact</a>
-        </nav>
+      </nav>
 
       <div class="header-actions">
         <button class="icon-btn rtl-toggle-btn desktop-only" title="Toggle RTL" aria-label="Toggle RTL"><i data-lucide="arrow-left-right"></i></button>
@@ -44,12 +45,13 @@
   <div class="mobile-drawer-overlay">
     <div class="mobile-drawer">
       <div class="drawer-header">
-        <a href="index.html" class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg><span>VERDANT</span></a>
+        <a href="index.html" class="brand-logo"><img src="assets/images/logo.png" alt="Verdant Terrace Logo" class="brand-logo-img"><span>VERDANT</span></a>
         <button class="icon-btn drawer-close-btn"><i data-lucide="x"></i></button>
       </div>
       <nav class="drawer-nav">
         <a href="index.html" class="drawer-nav-link">Home <i data-lucide="chevron-right"></i></a>
         <a href="home2.html" class="drawer-nav-link">Home 2 <i data-lucide="chevron-right"></i></a>
+        <a href="about.html" class="drawer-nav-link">About <i data-lucide="chevron-right"></i></a>
         <a href="services.html" class="drawer-nav-link active">Services <i data-lucide="chevron-right"></i></a>
         <a href="garden-styles.html" class="drawer-nav-link">Garden Styles <i data-lucide="chevron-right"></i></a>
         <a href="projects.html" class="drawer-nav-link">Projects <i data-lucide="chevron-right"></i></a>
@@ -69,157 +71,231 @@
 
   <main>
     <!-- PAGE HERO HEADER -->
-    <section style="padding: calc(var(--nav-height) + var(--space-2xl)) 0 var(--space-xl) 0; background-color: var(--bg-surface-elevated);">
-      <div class="container text-center" style="max-width: 800px; margin: 0 auto;">
+    <section style="padding: calc(var(--nav-height) + var(--space-2xl)) 0 var(--space-2xl) 0; background-color: var(--bg-surface-elevated);">
+      <div class="container text-center" style="max-width: 900px; margin: 0 auto;">
         <span class="subheading">DESIGN & ENGINEERING CAPABILITIES</span>
-        <h1 class="heading-xl">OUR SERVICES</h1>
+        <h1 class="page-hero-title">OUR SERVICES</h1>
         <p class="body-lead" style="margin-top: var(--space-md);">
-          From structural load evaluation to smart drip automation, explore our end-to-end rooftop landscape architecture services.
+          From structural load calculations to IoT automated hydration, explore our full spectrum of rooftop landscape architecture capabilities.
         </p>
       </div>
     </section>
 
-    <!-- 9 STAGGERED SERVICES -->
-    <section style="padding: var(--space-3xl) 0;">
+    <!-- KEY METRICS BANNER -->
+    <section style="padding: 0 0 var(--space-3xl) 0;">
       <div class="container">
-        <div class="services-staggered">
+        <div class="stats-banner">
+          <div class="stat-item">
+            <span class="stat-number">250+</span>
+            <span class="stat-label">Terraces Built</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Leak-Proof Guarantee</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">65%</span>
+            <span class="stat-label">Water Reduction</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">48H</span>
+            <span class="stat-label">Site Survey Turnaround</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 SERVICES SHOWCASE WITH FILTER TABS -->
+    <section style="padding: var(--space-2xl) 0 var(--space-4xl) 0;">
+      <div class="container">
+        
+        <!-- Category Filter Tabs -->
+        <div class="filter-tab-bar" id="services-category-filters">
+          <button class="filter-tab-btn active" data-filter="all">All Capabilities (9)</button>
+          <button class="filter-tab-btn" data-filter="architecture">Landscape Architecture</button>
+          <button class="filter-tab-btn" data-filter="botanical">Botanical Curation</button>
+          <button class="filter-tab-btn" data-filter="engineering">Smart Engineering</button>
+          <button class="filter-tab-btn" data-filter="structures">Structures & Pergolas</button>
+        </div>
+
+        <div class="services-staggered" id="services-list">
 
           <!-- Service 1 -->
-          <div class="service-row">
+          <div class="service-row service-item" data-category="architecture">
             <div class="service-content">
               <span class="badge">SERVICE 01</span>
-              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">1. Rooftop Garden Design</h2>
+              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">1. Rooftop Garden Design & Master Planning</h2>
               <p class="body-lead" style="margin-bottom: var(--space-md);">
-                Full spatial landscape architecture tailored for structural roof slabs. We analyze wind corridors, solar angles, and load limits to craft master plans.
+                Full spatial landscape architecture engineered for structural roof slabs. We analyze wind corridors, solar angles, and load limits to craft photorealistic 3D master plans.
               </p>
-              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary);">
-                <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><i data-lucide="check" style="color: var(--color-secondary);"></i> Structural weight load verification</li>
-                <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;"><i data-lucide="check" style="color: var(--color-secondary);"></i> Waterproof membrane protection</li>
-                <li style="display: flex; align-items: center; gap: 8px;"><i data-lucide="check" style="color: var(--color-secondary);"></i> 3D visual walkthrough modeling</li>
+              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Structural dead & live weight verification</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> 5-layer waterproof membrane protection</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Photorealistic 3D VR walkthrough modeling</li>
               </ul>
               <a href="contact.html" class="btn btn-primary">BOOK CONSULTATION</a>
             </div>
-            <div style="height: 400px; border-radius: var(--radius-lg); overflow: hidden;">
+            <div style="height: 420px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md);">
               <img src="https://i.pinimg.com/originals/56/a1/81/56a18142f799a8d4498c1a752a6a2736.png" alt="Rooftop Garden Architecture Design" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
 
           <!-- Service 2 -->
-          <div class="service-row">
+          <div class="service-row service-item" data-category="architecture structures">
             <div class="service-content">
               <span class="badge">SERVICE 02</span>
-              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">2. Terrace Landscape Design</h2>
+              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">2. Terrace Landscape Design & Hardscaping</h2>
               <p class="body-lead" style="margin-bottom: var(--space-md);">
-                Harmonizing outdoor living areas with natural elements. Custom teak decking, stone pathways, and integrated planter beds.
+                Harmonizing outdoor living areas with natural elements. Custom teak decking, thermal-treated composite tiles, basalt stone pathways, and integrated planter beds.
               </p>
+              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> FSC-certified weatherproof timber decking</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Sub-floor concealed drainage & cable routes</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Architectural raised retaining planters</li>
+              </ul>
               <a href="contact.html" class="btn btn-primary">BOOK CONSULTATION</a>
             </div>
-            <div style="height: 400px; border-radius: var(--radius-lg); overflow: hidden;">
+            <div style="height: 420px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md);">
               <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1000&q=80" alt="Terrace Landscape Architectural Decking" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
 
           <!-- Service 3 -->
-          <div class="service-row">
+          <div class="service-row service-item" data-category="architecture botanical">
             <div class="service-content">
               <span class="badge">SERVICE 03</span>
-              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">3. Vertical Garden Installation</h2>
+              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">3. Vertical Living Garden Walls</h2>
               <p class="body-lead" style="margin-bottom: var(--space-md);">
-                Living green walls designed with modular hydro-feeling pockets, integrated automated fertigation, and low-maintenance foliage.
+                Living green walls designed with modular hydro-feeling pockets, automated nutrient fertigation, and high-density air-purifying foliage that cools concrete walls.
               </p>
+              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Lightweight root-safe modular cassette panels</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Automated drip irrigation & nutrient injector</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> 14°C surface wall thermal reduction</li>
+              </ul>
               <a href="contact.html" class="btn btn-primary">BOOK CONSULTATION</a>
             </div>
-            <div style="height: 400px; border-radius: var(--radius-lg); overflow: hidden;">
+            <div style="height: 420px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md);">
               <img src="assets/images/vertical_garden_service3.jpg" alt="Vertical Living Green Wall Installation" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
 
           <!-- Service 4 -->
-          <div class="service-row">
+          <div class="service-row service-item" data-category="architecture">
             <div class="service-content">
               <span class="badge">SERVICE 04</span>
               <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">4. Balcony Garden Design</h2>
               <p class="body-lead" style="margin-bottom: var(--space-md);">
                 Maximizing compact high-rise apartment balconies with space-saving railing planters, vertical bamboo screens, and micro lounge seating.
               </p>
+              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> High-altitude wind safety anchoring</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Compact custom railing planters</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Acoustic noise barrier green screens</li>
+              </ul>
               <a href="contact.html" class="btn btn-primary">BOOK CONSULTATION</a>
             </div>
-            <div style="height: 400px; border-radius: var(--radius-lg); overflow: hidden;">
+            <div style="height: 420px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md);">
               <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1000&q=80" alt="Balcony Garden Architecture" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
 
           <!-- Service 5 -->
-          <div class="service-row">
+          <div class="service-row service-item" data-category="botanical">
             <div class="service-content">
               <span class="badge">SERVICE 05</span>
               <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">5. Climate-Adaptive Plant Selection</h2>
               <p class="body-lead" style="margin-bottom: var(--space-md);">
-                Horticultural experts select native, drought-hardy, wind-resistant species tailored specifically for rooftop micro-climates.
+                Horticultural experts select native, drought-hardy, wind-resistant species tailored specifically for rooftop micro-climates and solar heat intensities.
               </p>
+              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> High-wind & drought-tolerant species</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Lightweight volcanic perlite substrate blends</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Native pollinator-friendly selections</li>
+              </ul>
               <a href="contact.html" class="btn btn-primary">BOOK CONSULTATION</a>
             </div>
-            <div style="height: 400px; border-radius: var(--radius-lg); overflow: hidden;">
+            <div style="height: 420px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md);">
               <img src="https://images.unsplash.com/photo-1446071103084-c257b5f70672?auto=format&fit=crop&w=1000&q=80" alt="Climate Adaptive Plant Selection Nursery" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
 
           <!-- Service 6 -->
-          <div class="service-row">
+          <div class="service-row service-item" data-category="engineering">
             <div class="service-content">
               <span class="badge">SERVICE 06</span>
-              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">6. Smart Irrigation System Design</h2>
+              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">6. Smart IoT Irrigation System Design</h2>
               <p class="body-lead" style="margin-bottom: var(--space-md);">
-                Automated Wi-Fi drip irrigation networks with soil moisture sensors, weather forecasting integration, and sub-surface delivery lines.
+                Automated Wi-Fi drip irrigation networks with soil moisture sensors, weather forecasting integration, and sub-surface delivery lines that eliminate human error.
               </p>
+              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Smartphone app control & leak sensors</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Automated weather-adaptive rain skip</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Pressure-compensating micro drip emitters</li>
+              </ul>
               <a href="contact.html" class="btn btn-primary">BOOK CONSULTATION</a>
             </div>
-            <div style="height: 400px; border-radius: var(--radius-lg); overflow: hidden;">
+            <div style="height: 420px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md);">
               <img src="https://images.unsplash.com/photo-1563298723-dcfebaa392e3?auto=format&fit=crop&w=1000&q=80" alt="Smart Drip Irrigation System Controller" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
 
           <!-- Service 7 -->
-          <div class="service-row">
+          <div class="service-row service-item" data-category="structures">
             <div class="service-content">
               <span class="badge">SERVICE 07</span>
-              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">7. Outdoor Seating & Pergola</h2>
+              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">7. Outdoor Seating & Louvered Pergolas</h2>
               <p class="body-lead" style="margin-bottom: var(--space-md);">
-                Custom weather-proof louvered pergolas, outdoor kitchens, fire lounge pits, and built-in architectural bench seating.
+                Custom weather-proof motorized aluminum louvers, outdoor sky kitchens, fire lounge pits, and built-in architectural teak daybeds.
               </p>
+              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Motorized rain-sensing roof louvers</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Built-in BBQ counters & quartz prep sinks</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Marine-grade anti-corrosion finishes</li>
+              </ul>
               <a href="contact.html" class="btn btn-primary">BOOK CONSULTATION</a>
             </div>
-            <div style="height: 400px; border-radius: var(--radius-lg); overflow: hidden;">
+            <div style="height: 420px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md);">
               <img src="https://images.unsplash.com/photo-1512915922686-57c11dde9b6b?auto=format&fit=crop&w=1000&q=80" alt="Outdoor Pergola Lounging Area" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
 
           <!-- Service 8 -->
-          <div class="service-row">
+          <div class="service-row service-item" data-category="botanical">
             <div class="service-content">
               <span class="badge">SERVICE 08</span>
-              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">8. Kitchen & Herb Gardens</h2>
+              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">8. Kitchen & Culinary Herb Gardens</h2>
               <p class="body-lead" style="margin-bottom: var(--space-md);">
-                Raised organic culinary beds with integrated soil aeration, drip lines, and aromatic herbs for farm-to-table urban living.
+                Raised organic cedar beds with integrated soil aeration, sub-surface drip lines, and aromatic culinary greens for fresh farm-to-table urban dining.
               </p>
+              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Organic mineral soil conditioning</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Ergonomic raised cedar growing beds</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Year-round organic pest barrier systems</li>
+              </ul>
               <a href="contact.html" class="btn btn-primary">BOOK CONSULTATION</a>
             </div>
-            <div style="height: 400px; border-radius: var(--radius-lg); overflow: hidden;">
+            <div style="height: 420px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md);">
               <img src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=1000&q=80" alt="Rooftop Kitchen Herb Garden Planters" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
 
           <!-- Service 9 -->
-          <div class="service-row">
+          <div class="service-row service-item" data-category="engineering botanical">
             <div class="service-content">
               <span class="badge">SERVICE 09</span>
-              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">9. Garden Maintenance Planning</h2>
+              <h2 class="heading-md" style="margin: var(--space-xs) 0 var(--space-md) 0;">9. Concierge Garden Care & Health Maintenance</h2>
               <p class="body-lead" style="margin-bottom: var(--space-md);">
-                Long-term care schedules, quarterly pruning, organic nutrient enrichment, and automated system health checks.
+                Long-term care schedules, quarterly horticultural pruning, organic micronutrient replenishment, and automated IoT system health inspections.
               </p>
+              <ul style="margin-bottom: var(--space-lg); color: var(--text-secondary); display: flex; flex-direction: column; gap: 8px;">
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Bi-weekly / monthly horticulturist visits</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Seasonal plant refreshing & nutrient boost</li>
+                <li style="display: flex; align-items: center; gap: 10px;"><i data-lucide="check-circle" style="color: var(--color-secondary); width: 18px; height: 18px;"></i> Irrigation filter flushing & valve audits</li>
+              </ul>
               <a href="contact.html" class="btn btn-primary">BOOK CONSULTATION</a>
             </div>
-            <div style="height: 400px; border-radius: var(--radius-lg); overflow: hidden;">
+            <div style="height: 420px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md);">
               <img src="https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=1000&q=80" alt="Professional Garden Maintenance Care" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
           </div>
@@ -228,17 +304,222 @@
       </div>
     </section>
 
+    <!-- SPECIALIZED CAPABILITIES BENTO GRID -->
+    <section style="padding: var(--space-3xl) 0; background-color: var(--bg-surface-elevated);">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto var(--space-2xl) auto;">
+          <span class="subheading">ARCHITECTURAL ADD-ONS</span>
+          <h2 class="heading-lg">Specialized Living Features</h2>
+          <p class="body-sm" style="margin-top: var(--space-xs);">Elevate your sky retreat with our precision engineered architectural add-ons.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-lg);">
+          <!-- Bento 1 -->
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+            <div class="bento-icon-wrapper" style="margin-bottom: var(--space-md);"><i data-lucide="sun-medium"></i></div>
+            <h3 class="heading-sm" style="margin-bottom: 6px;">Motorized Louvers</h3>
+            <p class="body-sm">Automated rotating roof louvers with rain and sun sensors that close automatically during storms.</p>
+          </div>
+
+          <!-- Bento 2 -->
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+            <div class="bento-icon-wrapper" style="margin-bottom: var(--space-md);"><i data-lucide="sparkles"></i></div>
+            <h3 class="heading-sm" style="margin-bottom: 6px;">Twilight Lighting</h3>
+            <p class="body-sm">Concealed warm 2700K low-voltage strip lighting, up-lit specimen trees, and recessed step accents.</p>
+          </div>
+
+          <!-- Bento 3 -->
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+            <div class="bento-icon-wrapper" style="margin-bottom: var(--space-md);"><i data-lucide="volume-x"></i></div>
+            <h3 class="heading-sm" style="margin-bottom: 6px;">Acoustic Buffers</h3>
+            <p class="body-sm">Laminated glass wind deflection screens and dense bamboo planters that dampen urban street noise.</p>
+          </div>
+
+          <!-- Bento 4 -->
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+            <div class="bento-icon-wrapper" style="margin-bottom: var(--space-md);"><i data-lucide="cpu"></i></div>
+            <h3 class="heading-sm" style="margin-bottom: 6px;">IoT Fertigation Hubs</h3>
+            <p class="body-sm">Autonomous micro-dosing systems delivering precise organic bio-nutrients directly to root zones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURAL PACKAGES & SCOPE MATRIX -->
+    <section style="padding: var(--space-3xl) 0;">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto var(--space-2xl) auto;">
+          <span class="subheading">ENGAGEMENT TIERS</span>
+          <h2 class="heading-lg">Turnkey Delivery Packages</h2>
+          <p class="body-sm" style="margin-top: var(--space-xs);">Transparent scopes tailored from concept planning to full luxury turnkeys.</p>
+        </div>
+
+        <div class="packages-grid">
+          
+          <!-- Package 1 -->
+          <div class="package-card">
+            <span class="badge" style="width: fit-content;">TIER 01</span>
+            <h3 class="heading-md" style="margin: var(--space-xs) 0;">Concept Blueprint</h3>
+            <p class="body-sm">Ideal for developers & architects needing structural calculations and full 3D master plans.</p>
+            <div class="package-price">Concept Master</div>
+            <div class="package-features">
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Structural slab dead/live weight audit</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Photorealistic 3D renders & VR model</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Botanical flora & soil substrate matrix</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Irrigation schematic & piping blueprint</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Comprehensive Bill of Quantities (BOQ)</span></div>
+            </div>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%; justify-content: center;">SELECT BLUEPRINT</a>
+          </div>
+
+          <!-- Package 2 (Featured) -->
+          <div class="package-card featured">
+            <span class="package-featured-badge">MOST POPULAR</span>
+            <span class="badge" style="width: fit-content; background-color: var(--color-primary); color: #F1F4EA;">TIER 02</span>
+            <h3 class="heading-md" style="margin: var(--space-xs) 0;">Turnkey Living Terrace</h3>
+            <p class="body-sm">Our signature complete design, construction, teak hardscaping, and planting installation.</p>
+            <div class="package-price">Turnkey Build</div>
+            <div class="package-features">
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Everything in Concept Blueprint</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Complete 5-layer waterproof installation</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>FSC teak decking & built-in planters</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Smart IoT automated drip irrigation</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Hand-selected mature flora planting</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>6 months complimentary concierge care</span></div>
+            </div>
+            <a href="contact.html" class="btn btn-primary" style="width: 100%; justify-content: center;">BOOK TURNKEY BUILD</a>
+          </div>
+
+          <!-- Package 3 -->
+          <div class="package-card">
+            <span class="badge" style="width: fit-content;">TIER 03</span>
+            <h3 class="heading-md" style="margin: var(--space-xs) 0;">Luxury Sky Deck</h3>
+            <p class="body-sm">Ultimate bespoke penthouse estate with motorized pergolas, fire pits, and twilight lighting.</p>
+            <div class="package-price">Bespoke Estate</div>
+            <div class="package-features">
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Everything in Turnkey Living Terrace</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Motorized louvered pergola & shade screens</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Custom outdoor kitchen & granite BBQ bar</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Architectural low-voltage twilight lighting</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>Specimen bonsai & mature olive trees</span></div>
+              <div class="package-feature-item"><i data-lucide="check"></i> <span>1 year dedicated concierge horticulturist</span></div>
+            </div>
+            <a href="contact.html" class="btn btn-secondary" style="width: 100%; justify-content: center;">SELECT SKY DECK</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ROOFTOP ENGINEERING FAQ ACCORDION -->
+    <section style="padding: var(--space-3xl) 0; background-color: var(--bg-surface-elevated);">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto var(--space-2xl) auto;">
+          <span class="subheading">ENGINEERING TRANSPARENCY</span>
+          <h2 class="heading-lg">Frequently Asked Questions</h2>
+          <p class="body-sm" style="margin-top: var(--space-xs);">Clear answers regarding structural loads, waterproofing, wind safety, and care.</p>
+        </div>
+
+        <div class="faq-grid">
+          <!-- FAQ 1 -->
+          <div class="faq-item active">
+            <button class="faq-question">
+              <span>How do you verify our building slab can support the garden's dead weight?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Our structural engineers review your building's structural drawings and conduct non-destructive slab load audits. We engineer custom ultra-lightweight substrate mediums (volcanic perlite, expanded clay, and organic coco-peat) that weigh up to 60% less than traditional soil, ensuring all weight remains well below certified load safety limits.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Will a rooftop garden cause water seepage or leakage into rooms below?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>No. We apply a military-grade 5-layer waterproofing protocol comprising elastomeric root-barrier membranes, drainage retention mats, filtration geotextiles, and specialized slope channels. All installations are backed by our 100% Leak-Proof Written Warranty.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How do your plants survive high wind and direct sun exposure at 20+ stories?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Our horticulturists curate botanical species specifically adapted to rooftop micro-climates. We pair aerodynamic foliage with sub-surface drip hydration that prevents solar evaporation, along with engineered bamboo wind buffers and heavy anchored root stabilization.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What maintenance is required after the rooftop garden is built?</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Thanks to our automated IoT drip irrigation systems, day-to-day watering is 100% autonomous. For ongoing vitality, our concierge care team provides bi-weekly or monthly visits for pruning, organic fertilization, system filter flushing, and plant health monitoring.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
     <!-- SECTION CTA -->
-    <section style="padding: var(--space-3xl) 0; background-color: #08140E; color: #F1F4EA; text-align: center;">
+    <section style="padding: var(--space-3xl) 0; background: linear-gradient(135deg, #08140E 0%, #173B2A 100%); color: #F1F4EA; text-align: center;">
       <div class="container" style="max-width: 800px;">
-        <h2 class="heading-lg">READY TO TRANSFORM YOUR ROOFTOP?</h2>
+        <span class="subheading" style="color: var(--color-accent);">START YOUR TRANSFORMATION</span>
+        <h2 class="heading-lg" style="color: #F1F4EA; margin-top: var(--space-xs);">Ready to Transform Your Rooftop?</h2>
         <p class="body-lead" style="color: #B5C7BB; margin: var(--space-md) 0 var(--space-xl) 0;">
-          Our senior landscape architects are ready to inspect your terrace.
+          Our senior landscape architects and structural engineers are ready to inspect your terrace.
         </p>
-        <a href="contact.html" class="btn btn-primary">BOOK FREE SITE VISIT</a>
+        <a href="contact.html" class="btn btn-primary" style="background-color: var(--color-accent); color: var(--color-primary); font-weight: 700;">BOOK FREE SITE INSPECTION</a>
       </div>
     </section>
   </main>
+
+  <script>
+    // Services Category Filter
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterButtons = document.querySelectorAll('#services-category-filters .filter-tab-btn');
+      const serviceItems = document.querySelectorAll('.service-item');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filterValue = btn.getAttribute('data-filter');
+
+          serviceItems.forEach(item => {
+            const categories = item.getAttribute('data-category') || '';
+            if (filterValue === 'all' || categories.includes(filterValue)) {
+              item.style.display = 'grid';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // FAQ Accordion Toggle
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(item => {
+        const questionBtn = item.querySelector('.faq-question');
+        questionBtn.addEventListener('click', () => {
+          const isOpen = item.classList.contains('active');
+          faqItems.forEach(i => i.classList.remove('active'));
+          if (!isOpen) {
+            item.classList.add('active');
+          }
+        });
+      });
+    });
+  </script>
 
   <!-- GLOBAL FOOTER -->
   <footer class="site-footer">
@@ -247,7 +528,7 @@
         <!-- Brand -->
         <div>
           <a href="index.html" class="brand-logo" style="color: #F1F4EA; margin-bottom: var(--space-md);">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg>
+            <img src="assets/images/logo.png" alt="Verdant Terrace Logo" class="brand-logo-img">
             <span>VERDANT</span>
           </a>
           <p class="body-sm" style="color: #B5C7BB; max-width: 280px;">

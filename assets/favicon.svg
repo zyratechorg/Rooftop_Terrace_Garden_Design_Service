@@ -1,4 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="8" fill="#173B2A"/>
-  <path d="M16 24V11M16 16C12.5 16 10 13.5 10 10C13.5 10 16 12.5 16 16ZM16 19C19.5 19 22 16.5 22 13C18.5 13 16 15.5 16 19Z" stroke="#D8B982" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#173B2A"/>
+  <g fill="#D8B982" transform="translate(6, 10) scale(0.104)">
+    <!-- Ground Line -->
+    <rect x="25" y="275" width="450" height="18" rx="6" />
+
+    <!-- Left Tree -->
+    <rect x="58" y="220" width="12" height="55" />
+    <path d="M63 98 C30 145 25 185 25 210 C25 228 42 228 63 228 C84 228 101 228 101 210 C101 185 96 145 63 98 Z" />
+
+    <!-- Right Tree -->
+    <rect x="430" y="220" width="12" height="55" />
+    <path d="M437 98 C404 145 399 185 399 210 C399 228 416 228 437 228 C458 228 475 228 475 210 C475 185 470 145 437 98 Z" />
+
+    <!-- Chimney -->
+    <path d="M312 135 L312 85 L340 85 L340 152 Z" />
+    
+    <!-- House -->
+    <path d="M250 52 L130 146 L144 158 L250 74 L356 158 L370 146 Z" />
+    <rect x="140" y="148" width="220" height="127" />
+
+    <!-- Window -->
+    <rect x="222" y="125" width="24" height="24" fill="#173B2A" />
+    <rect x="254" y="125" width="24" height="24" fill="#173B2A" />
+    <rect x="222" y="157" width="24" height="24" fill="#173B2A" />
+    <rect x="254" y="157" width="24" height="24" fill="#173B2A" />
+
+    <!-- Fence -->
+    <rect x="95" y="210" width="310" height="16" />
+    <rect x="95" y="246" width="310" height="16" />
+    <path d="M112 186 Q120 178 128 186 L128 270 L112 270 Z" />
+    <path d="M140 186 Q148 178 156 186 L156 270 L140 270 Z" />
+    <path d="M168 186 Q176 178 184 186 L184 270 L168 270 Z" />
+    <path d="M196 186 Q204 178 212 186 L212 270 L196 270 Z" />
+    <path d="M224 186 Q232 178 240 186 L240 270 L224 270 Z" />
+    <path d="M252 186 Q260 178 268 186 L268 270 L252 270 Z" />
+    <path d="M280 186 Q288 178 296 186 L296 270 L280 270 Z" />
+    <path d="M308 186 Q316 178 324 186 L324 270 L308 270 Z" />
+    <path d="M336 186 Q344 178 352 186 L352 270 L336 270 Z" />
+    <path d="M364 186 Q372 178 380 186 L380 270 L364 270 Z" />
+    <path d="M392 186 Q400 178 408 186 L408 270 L392 270 Z" />
+  </g>
 </svg>

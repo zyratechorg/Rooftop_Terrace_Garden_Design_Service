@@ -16,17 +16,18 @@
   <!-- HEADER -->
   <header class="site-header">
     <div class="container header-container">
-      <a href="index.html" class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg><span>VERDANT</span></a>
+      <a href="index.html" class="brand-logo"><img src="assets/images/logo.png" alt="Verdant Terrace Logo" class="brand-logo-img"><span>VERDANT</span></a>
 
       <nav class="nav-menu">
         <a href="index.html" class="nav-link">Home</a>
         <a href="home2.html" class="nav-link">Home 2</a>
+        <a href="about.html" class="nav-link active">About</a>
         <a href="services.html" class="nav-link">Services</a>
         <a href="garden-styles.html" class="nav-link">Garden Styles</a>
         <a href="projects.html" class="nav-link">Projects</a>
         <a href="blog.html" class="nav-link">Blog</a>
         <a href="contact.html" class="nav-link">Contact</a>
-        </nav>
+      </nav>
 
       <div class="header-actions">
         <button class="icon-btn rtl-toggle-btn desktop-only" title="Toggle RTL"><i data-lucide="arrow-left-right"></i></button>
@@ -44,12 +45,13 @@
   <div class="mobile-drawer-overlay">
     <div class="mobile-drawer">
       <div class="drawer-header">
-        <a href="index.html" class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg><span>VERDANT</span></a>
+        <a href="index.html" class="brand-logo"><img src="assets/images/logo.png" alt="Verdant Terrace Logo" class="brand-logo-img"><span>VERDANT</span></a>
         <button class="icon-btn drawer-close-btn"><i data-lucide="x"></i></button>
       </div>
       <nav class="drawer-nav">
         <a href="index.html" class="drawer-nav-link">Home <i data-lucide="chevron-right"></i></a>
         <a href="home2.html" class="drawer-nav-link">Home 2 <i data-lucide="chevron-right"></i></a>
+        <a href="about.html" class="drawer-nav-link active">About <i data-lucide="chevron-right"></i></a>
         <a href="services.html" class="drawer-nav-link">Services <i data-lucide="chevron-right"></i></a>
         <a href="garden-styles.html" class="drawer-nav-link">Garden Styles <i data-lucide="chevron-right"></i></a>
         <a href="projects.html" class="drawer-nav-link">Projects <i data-lucide="chevron-right"></i></a>
@@ -69,184 +71,277 @@
 
   <main>
     <!-- PAGE HERO HEADER -->
-    <section style="padding: calc(var(--nav-height) + var(--space-2xl)) 0 var(--space-xl) 0; background-color: var(--bg-surface-elevated);">
-      <div class="container text-center" style="max-width: 800px; margin: 0 auto;">
-        <span class="subheading">STUDIO MANIFESTO</span>
-        <h1 class="heading-xl">ABOUT VERDANT TERRACE</h1>
+    <section style="padding: calc(var(--nav-height) + var(--space-2xl)) 0 var(--space-2xl) 0; background-color: var(--bg-surface-elevated);">
+      <div class="container text-center" style="max-width: 900px; margin: 0 auto;">
+        <span class="subheading">STUDIO MANIFESTO & PHILOSOPHY</span>
+        <h1 class="page-hero-title">ABOUT VERDANT TERRACE</h1>
         <p class="body-lead" style="margin-top: var(--space-md);">
-          We transform overlooked rooftop slabs into living architectural masterpieces.
+          We transform overlooked concrete rooftop slabs into resilient, self-sustaining living architectural masterpieces.
         </p>
       </div>
     </section>
 
-    <!-- OUR STORY -->
-    <section style="padding: var(--space-3xl) 0;">
+    <!-- KEY STATS COUNTER BANNER -->
+    <section style="padding: 0 0 var(--space-3xl) 0;">
       <div class="container">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2xl); align-items: center;">
-          <div>
-            <span class="subheading">OUR ORIGINS</span>
-            <h2 class="heading-lg" style="margin: var(--space-xs) 0 var(--space-md) 0;">Reclaiming Urban Rooftops</h2>
-            <p class="body-lead" style="margin-bottom: var(--space-md);">
-              Founded by landscape architects and structural engineers, Verdant Terrace was born from a singular realization: urban rooftops represent the largest unutilized canvas in modern cities.
-            </p>
-            <p class="body-sm" style="color: var(--text-secondary);">
-              Instead of letting roof spaces sit idle under scorching heat, we engineer self-sustaining botanical ecosystems that reduce building temperatures, enhance well-being, and create private sanctuaries in the sky.
-            </p>
+        <div class="stats-banner">
+          <div class="stat-item">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Years of Craft</span>
           </div>
-          <div style="height: 440px; border-radius: var(--radius-xl); overflow: hidden;">
+          <div class="stat-item">
+            <span class="stat-number">250+</span>
+            <span class="stat-label">Terraces Engineered</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">15+</span>
+            <span class="stat-label">Design Awards</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Safety Record</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR STORY / ORIGINS -->
+    <section style="padding: var(--space-2xl) 0;">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3xl); align-items: center;">
+          <div>
+            <span class="subheading">OUR STORY</span>
+            <h2 class="heading-lg" style="margin: var(--space-xs) 0 var(--space-md) 0;">Reclaiming Urban Skylines Through Living Architecture</h2>
+            <p class="body-lead" style="margin-bottom: var(--space-md);">
+              Founded in 2016 by landscape architects and structural engineers, Verdant Terrace was born from a singular realization: urban rooftops represent the largest untapped canvas for biodiversity in modern cities.
+            </p>
+            <p class="body-sm" style="color: var(--text-secondary); margin-bottom: var(--space-lg); line-height: 1.8;">
+              Instead of letting roof spaces sit idle under scorching sun, we design and engineer bespoke rooftop sanctuaries that lower building temperatures, improve indoor air quality, and bring the restorative calm of nature to everyday living.
+            </p>
+            <div style="display: flex; gap: var(--space-lg); border-top: 1px solid var(--border-color); padding-top: var(--space-md);">
+              <div>
+                <strong style="display: block; font-size: 1.1rem; color: var(--color-primary);">Certified Engineering</strong>
+                <span class="body-sm">Structural weight safety compliance</span>
+              </div>
+              <div>
+                <strong style="display: block; font-size: 1.1rem; color: var(--color-primary);">Smart Eco-Systems</strong>
+                <span class="body-sm">Automated IoT drip hydration</span>
+              </div>
+            </div>
+          </div>
+          <div style="height: 480px; border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-md); position: relative;">
             <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1000&q=80" alt="Verdant Terrace Architecture Studio Story" style="width: 100%; height: 100%; object-fit: cover;">
           </div>
         </div>
       </div>
     </section>
 
-    <!-- OUR PHILOSOPHY -->
+    <!-- CORE PHILOSOPHY BENTO GRID -->
     <section style="padding: var(--space-3xl) 0; background-color: var(--bg-surface-elevated);">
       <div class="container">
-        <div style="text-align: center; max-width: 700px; margin: 0 auto var(--space-2xl) auto;">
-          <span class="subheading">THE CORE TRIAD</span>
-          <h2 class="heading-lg">ARCHITECTURE + NATURE + LIFESTYLE</h2>
+        <div style="text-align: center; max-width: 720px; margin: 0 auto var(--space-2xl) auto;">
+          <span class="subheading">OUR GUIDING PRINCIPLES</span>
+          <h2 class="heading-lg">THE VERDANT TRIAD</h2>
+          <p class="body-sm" style="margin-top: var(--space-xs);">Every project balances structural rigor, botanical excellence, and refined outdoor living.</p>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-lg);">
-          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
-            <div class="bento-icon-wrapper"><i data-lucide="building-2"></i></div>
-            <h3 class="heading-md" style="margin-bottom: var(--space-xs);">01. ARCHITECTURE</h3>
-            <p class="body-sm">Structural weight calculations, waterproof barrier protection, and seamless integration with existing building geometry.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-lg);">
+          <!-- Principle 1 -->
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color); display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div class="bento-icon-wrapper" style="margin-bottom: var(--space-md);"><i data-lucide="shield-check"></i></div>
+              <span class="badge" style="margin-bottom: var(--space-xs);">PILLAR 01</span>
+              <h3 class="heading-md" style="margin: var(--space-xs) 0;">Structural Integrity</h3>
+              <p class="body-sm" style="margin-top: var(--space-xs); line-height: 1.7;">
+                Rigorous slab dead-load and live-load calculations, 5-layer waterproof membrane protection, and high-altitude wind load stabilization.
+              </p>
+            </div>
+            <div style="margin-top: var(--space-lg); padding-top: var(--space-sm); border-top: 1px dashed var(--border-color); font-size: 0.8rem; color: var(--color-secondary); font-weight: 600;">
+              ZERO LEAKAGE GUARANTEE
+            </div>
           </div>
 
-          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
-            <div class="bento-icon-wrapper"><i data-lucide="tree-pine"></i></div>
-            <h3 class="heading-md" style="margin-bottom: var(--space-xs);">02. NATURE</h3>
-            <p class="body-sm">Curating climate-resilient flora, micro-drip hydration, and soil biodiversity tailored for elevated wind corridors.</p>
+          <!-- Principle 2 -->
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color); display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div class="bento-icon-wrapper" style="margin-bottom: var(--space-md);"><i data-lucide="leaf"></i></div>
+              <span class="badge" style="margin-bottom: var(--space-xs);">PILLAR 02</span>
+              <h3 class="heading-md" style="margin: var(--space-xs) 0;">Botanical Science</h3>
+              <p class="body-sm" style="margin-top: var(--space-xs); line-height: 1.7;">
+                Curating climate-resilient flora, lightweight engineered substrate mediums, and automated micro-drip networks tailored for rooftop sun exposures.
+              </p>
+            </div>
+            <div style="margin-top: var(--space-lg); padding-top: var(--space-sm); border-top: 1px dashed var(--border-color); font-size: 0.8rem; color: var(--color-secondary); font-weight: 600;">
+              NATIVE & ADAPTIVE SPECIES
+            </div>
           </div>
 
-          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
-            <div class="bento-icon-wrapper"><i data-lucide="sun"></i></div>
-            <h3 class="heading-md" style="margin-bottom: var(--space-xs);">03. LIFESTYLE</h3>
-            <p class="body-sm">Creating functional outdoor lounges, dining decks, and twilight lighting for meaningful daily living.</p>
+          <!-- Principle 3 -->
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-lg); border: 1px solid var(--border-color); display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div class="bento-icon-wrapper" style="margin-bottom: var(--space-md);"><i data-lucide="sparkles"></i></div>
+              <span class="badge" style="margin-bottom: var(--space-xs);">PILLAR 03</span>
+              <h3 class="heading-md" style="margin: var(--space-xs) 0;">Elevated Lifestyle</h3>
+              <p class="body-sm" style="margin-top: var(--space-xs); line-height: 1.7;">
+                Bespoke weather-treated pergolas, outdoor dining zones, twilight ambient lighting, and serene water features for mindful living.
+              </p>
+            </div>
+            <div style="margin-top: var(--space-lg); padding-top: var(--space-sm); border-top: 1px dashed var(--border-color); font-size: 0.8rem; color: var(--color-secondary); font-weight: 600;">
+              DAY-TO-NIGHT HARMONY
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- OUR 6-STEP DESIGN PROCESS -->
+    <!-- 6-STEP DESIGN PROCESS ROADMAP -->
     <section style="padding: var(--space-3xl) 0;">
       <div class="container">
         <div style="text-align: center; margin-bottom: var(--space-2xl);">
           <span class="subheading">SYSTEMATIC WORKFLOW</span>
-          <h2 class="heading-lg">OUR DESIGN PROCESS</h2>
+          <h2 class="heading-lg">OUR 6-STEP DESIGN PROCESS</h2>
+          <p class="body-sm" style="margin-top: var(--space-xs);">How we take your project from raw concrete to lush sky retreat.</p>
         </div>
 
         <div class="timeline-stepper">
           <div class="step-card">
             <div class="step-number">01</div>
-            <h4 class="heading-sm">SITE VISIT</h4>
-            <p class="body-sm">Structural slab & solar audit.</p>
+            <h4 class="heading-sm">SITE & SLAB AUDIT</h4>
+            <p class="body-sm">Structural weight capacity, wind path analysis, solar heat mapping, and drainage inspection.</p>
           </div>
 
           <div class="step-card">
             <div class="step-number">02</div>
-            <h4 class="heading-sm">CONCEPT</h4>
-            <p class="body-sm">3D master plan & spatial layout.</p>
+            <h4 class="heading-sm">3D BLUEPRINT</h4>
+            <p class="body-sm">Photorealistic 3D renders, architectural zoning, layout circulation, and shade modeling.</p>
           </div>
 
           <div class="step-card">
             <div class="step-number">03</div>
-            <h4 class="heading-sm">SELECTION</h4>
-            <p class="body-sm">Botanical species curation.</p>
+            <h4 class="heading-sm">FLORA SELECTION</h4>
+            <p class="body-sm">Hand-selecting hardy, drought-tolerant species suited to your rooftop micro-climate.</p>
           </div>
 
           <div class="step-card">
             <div class="step-number">04</div>
-            <h4 class="heading-sm">IRRIGATION</h4>
-            <p class="body-sm">Smart drip network design.</p>
+            <h4 class="heading-sm">SMART HYDRATION</h4>
+            <p class="body-sm">Engineering IoT-enabled drip networks with weather sensors for 65% water savings.</p>
           </div>
 
           <div class="step-card">
             <div class="step-number">05</div>
-            <h4 class="heading-sm">INSTALLATION</h4>
-            <p class="body-sm">Precision build & planting.</p>
+            <h4 class="heading-sm">PRECISION BUILD</h4>
+            <p class="body-sm">Waterproof layer installation, bespoke planter fabrication, teak decking, and planting.</p>
           </div>
 
           <div class="step-card">
             <div class="step-number">06</div>
-            <h4 class="heading-sm">CARE</h4>
-            <p class="body-sm">Ongoing health maintenance.</p>
+            <h4 class="heading-sm">CARE & GROWTH</h4>
+            <p class="body-sm">Scheduled pruning, organic nutrition, seasonal audits, and ongoing horticultural health.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SUSTAINABILITY -->
+    <!-- SUSTAINABILITY & ECOLOGICAL IMPACT -->
     <section style="padding: var(--space-3xl) 0; background-color: var(--bg-surface-elevated);">
       <div class="container">
         <div style="text-align: center; max-width: 700px; margin: 0 auto var(--space-2xl) auto;">
-          <span class="subheading">ECO-SYSTEM INTEGRITY</span>
+          <span class="subheading">ENVIRONMENTAL RESPONSIBILITY</span>
           <h2 class="heading-lg">SUSTAINABILITY PRINCIPLES</h2>
+          <p class="body-sm" style="margin-top: var(--space-xs);">Building climate-positive landscapes that enrich our cities.</p>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-md);">
-          <div style="background-color: var(--bg-surface); padding: var(--space-lg); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
-            <i data-lucide="droplet" style="color: var(--color-secondary); margin-bottom: 8px;"></i>
-            <h4 class="heading-sm">Water Efficiency</h4>
-            <p class="body-sm">65% water reduction via precision drip sensors.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-md);">
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <i data-lucide="droplets" style="color: var(--color-secondary); width: 28px; height: 28px; margin-bottom: var(--space-sm);"></i>
+            <h4 class="heading-sm" style="margin-bottom: 6px;">Water Conservation</h4>
+            <p class="body-sm">65% reduction in potable water consumption using root-level sensors and rainwater harvesting links.</p>
           </div>
 
-          <div style="background-color: var(--bg-surface); padding: var(--space-lg); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
-            <i data-lucide="flower" style="color: var(--color-secondary); margin-bottom: 8px;"></i>
-            <h4 class="heading-sm">Native Flora</h4>
-            <p class="body-sm">Local species that thrive without artificial chemical boost.</p>
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <i data-lucide="thermometer-snowflake" style="color: var(--color-secondary); width: 28px; height: 28px; margin-bottom: var(--space-sm);"></i>
+            <h4 class="heading-sm" style="margin-bottom: 6px;">Thermal Cooling</h4>
+            <p class="body-sm">Reduces roof surface temperature by up to 14°C, significantly cutting indoor HVAC energy costs.</p>
           </div>
 
-          <div style="background-color: var(--bg-surface); padding: var(--space-lg); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
-            <i data-lucide="recycle" style="color: var(--color-secondary); margin-bottom: 8px;"></i>
-            <h4 class="heading-sm">Reusable Materials</h4>
-            <p class="body-sm">Sustainably harvested teak and recycled composite decking.</p>
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <i data-lucide="recycle" style="color: var(--color-secondary); width: 28px; height: 28px; margin-bottom: var(--space-sm);"></i>
+            <h4 class="heading-sm" style="margin-bottom: 6px;">Circular Materials</h4>
+            <p class="body-sm">FSC-certified timber, recycled polymer planters, and locally sourced stone aggregates.</p>
           </div>
 
-          <div style="background-color: var(--bg-surface); padding: var(--space-lg); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
-            <i data-lucide="bird" style="color: var(--color-secondary); margin-bottom: 8px;"></i>
-            <h4 class="heading-sm">Urban Biodiversity</h4>
-            <p class="body-sm">Creating sky stepping stones for migratory birds and pollinators.</p>
+          <div style="background-color: var(--bg-surface); padding: var(--space-xl); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <i data-lucide="bird" style="color: var(--color-secondary); width: 28px; height: 28px; margin-bottom: var(--space-sm);"></i>
+            <h4 class="heading-sm" style="margin-bottom: 6px;">Urban Biodiversity</h4>
+            <p class="body-sm">Creating vital stepping-stone sky habitats for native butterflies, bees, and migratory urban birds.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- TEAM -->
+    <!-- LEADERSHIP & EXPERT TEAM -->
     <section style="padding: var(--space-3xl) 0;">
       <div class="container">
         <div style="text-align: center; margin-bottom: var(--space-2xl);">
-          <span class="subheading">LEADERSHIP & TALENT</span>
-          <h2 class="heading-lg">OUR TEAM</h2>
+          <span class="subheading">THE MASTERMINDS</span>
+          <h2 class="heading-lg">OUR LEADERSHIP TEAM</h2>
+          <p class="body-sm" style="margin-top: var(--space-xs);">Meet the architects, engineers, and botanists guiding our practice.</p>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-lg);">
-          <div style="background-color: var(--bg-surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color);">
-            <div style="height: 320px;"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Ananya Rao Principal Landscape Architect" style="width: 100%; height: 100%; object-fit: cover;"></div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-lg);">
+          <!-- Member 1 -->
+          <div style="background-color: var(--bg-surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm); transition: transform var(--transition-fast);">
+            <div style="height: 300px;"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Ananya Rao Principal Landscape Architect" style="width: 100%; height: 100%; object-fit: cover;"></div>
             <div style="padding: var(--space-md);">
               <h4 class="heading-sm">Ananya Rao</h4>
-              <p class="body-sm" style="color: var(--color-accent);">Principal Landscape Architect</p>
+              <p class="body-sm" style="color: var(--color-accent); font-weight: 600; margin-bottom: 6px;">Principal Landscape Architect</p>
+              <p class="body-sm" style="font-size: 0.8rem; line-height: 1.5;">14+ years specializing in biophilic rooftop master planning and urban ecology.</p>
             </div>
           </div>
 
-          <div style="background-color: var(--bg-surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color);">
-            <div style="height: 320px;"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Karthik Subramanian Structural Engineer" style="width: 100%; height: 100%; object-fit: cover;"></div>
+          <!-- Member 2 -->
+          <div style="background-color: var(--bg-surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm); transition: transform var(--transition-fast);">
+            <div style="height: 300px;"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80" alt="Karthik Subramanian Head of Structural Engineering" style="width: 100%; height: 100%; object-fit: cover;"></div>
             <div style="padding: var(--space-md);">
               <h4 class="heading-sm">Karthik Subramanian</h4>
-              <p class="body-sm" style="color: var(--color-accent);">Head of Structural Engineering</p>
+              <p class="body-sm" style="color: var(--color-accent); font-weight: 600; margin-bottom: 6px;">Head of Structural Engineering</p>
+              <p class="body-sm" style="font-size: 0.8rem; line-height: 1.5;">Expert in seismic loads, slab waterproofing integrity, and elevated deck structures.</p>
             </div>
           </div>
 
-          <div style="background-color: var(--bg-surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color);">
-            <div style="height: 320px;"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Dr. Priya Menon Lead Horticulturist" style="width: 100%; height: 100%; object-fit: cover;"></div>
+          <!-- Member 3 -->
+          <div style="background-color: var(--bg-surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm); transition: transform var(--transition-fast);">
+            <div style="height: 300px;"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=600&q=80" alt="Dr. Priya Menon Lead Horticulturist" style="width: 100%; height: 100%; object-fit: cover;"></div>
             <div style="padding: var(--space-md);">
               <h4 class="heading-sm">Dr. Priya Menon</h4>
-              <p class="body-sm" style="color: var(--color-accent);">Lead Horticulturist</p>
+              <p class="body-sm" style="color: var(--color-accent); font-weight: 600; margin-bottom: 6px;">Lead Horticulturist</p>
+              <p class="body-sm" style="font-size: 0.8rem; line-height: 1.5;">PhD in Botanical Ecology; pioneering micro-climate flora curation for high rises.</p>
+            </div>
+          </div>
+
+          <!-- Member 4 -->
+          <div style="background-color: var(--bg-surface); border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm); transition: transform var(--transition-fast);">
+            <div style="height: 300px;"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Rohan Varma Project Director" style="width: 100%; height: 100%; object-fit: cover;"></div>
+            <div style="padding: var(--space-md);">
+              <h4 class="heading-sm">Rohan Varma</h4>
+              <p class="body-sm" style="color: var(--color-accent); font-weight: 600; margin-bottom: 6px;">Director of Turnkey Execution</p>
+              <p class="body-sm" style="font-size: 0.8rem; line-height: 1.5;">Overseeing flawless on-site logistics, crane lifting, and precision installation.</p>
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- SECTION CTA -->
+    <section style="padding: var(--space-3xl) 0; background: linear-gradient(135deg, #08140E 0%, #173B2A 100%); color: #F1F4EA; text-align: center;">
+      <div class="container" style="max-width: 800px;">
+        <span class="subheading" style="color: var(--color-accent);">START YOUR PROJECT</span>
+        <h2 class="heading-lg" style="color: #F1F4EA; margin-top: var(--space-xs);">Ready to Experience Living Architecture?</h2>
+        <p class="body-lead" style="color: #B5C7BB; margin: var(--space-md) 0 var(--space-xl) 0;">
+          Schedule an on-site structural and horticultural evaluation with our senior landscape architects today.
+        </p>
+        <a href="contact.html" class="btn btn-primary" style="background-color: var(--color-accent); color: var(--color-primary); font-weight: 700;">BOOK FREE SITE INSPECTION</a>
       </div>
     </section>
   </main>
@@ -258,7 +353,7 @@
         <!-- Brand -->
         <div>
           <a href="index.html" class="brand-logo" style="color: #F1F4EA; margin-bottom: var(--space-md);">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg>
+            <img src="assets/images/logo.png" alt="Verdant Terrace Logo" class="brand-logo-img">
             <span>VERDANT</span>
           </a>
           <p class="body-sm" style="color: #B5C7BB; max-width: 280px;">

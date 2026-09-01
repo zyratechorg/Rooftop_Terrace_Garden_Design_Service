@@ -16,17 +16,18 @@
   <!-- HEADER -->
   <header class="site-header">
     <div class="container header-container">
-      <a href="index.html" class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg><span>VERDANT</span></a>
+      <a href="index.html" class="brand-logo"><img src="assets/images/logo.png" alt="Verdant Terrace Logo" class="brand-logo-img"><span>VERDANT</span></a>
 
       <nav class="nav-menu">
         <a href="index.html" class="nav-link">Home</a>
         <a href="home2.html" class="nav-link">Home 2</a>
+        <a href="about.html" class="nav-link">About</a>
         <a href="services.html" class="nav-link">Services</a>
         <a href="garden-styles.html" class="nav-link">Garden Styles</a>
         <a href="projects.html" class="nav-link">Projects</a>
         <a href="blog.html" class="nav-link active">Blog</a>
         <a href="contact.html" class="nav-link">Contact</a>
-        </nav>
+      </nav>
 
       <div class="header-actions">
         <button class="icon-btn rtl-toggle-btn desktop-only" title="Toggle RTL"><i data-lucide="arrow-left-right"></i></button>
@@ -44,12 +45,13 @@
   <div class="mobile-drawer-overlay">
     <div class="mobile-drawer">
       <div class="drawer-header">
-        <a href="index.html" class="brand-logo"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg><span>VERDANT</span></a>
+        <a href="index.html" class="brand-logo"><img src="assets/images/logo.png" alt="Verdant Terrace Logo" class="brand-logo-img"><span>VERDANT</span></a>
         <button class="icon-btn drawer-close-btn"><i data-lucide="x"></i></button>
       </div>
       <nav class="drawer-nav">
         <a href="index.html" class="drawer-nav-link">Home <i data-lucide="chevron-right"></i></a>
         <a href="home2.html" class="drawer-nav-link">Home 2 <i data-lucide="chevron-right"></i></a>
+        <a href="about.html" class="drawer-nav-link">About <i data-lucide="chevron-right"></i></a>
         <a href="services.html" class="drawer-nav-link">Services <i data-lucide="chevron-right"></i></a>
         <a href="garden-styles.html" class="drawer-nav-link">Garden Styles <i data-lucide="chevron-right"></i></a>
         <a href="projects.html" class="drawer-nav-link">Projects <i data-lucide="chevron-right"></i></a>
@@ -70,72 +72,332 @@
   <main>
     <!-- PAGE HERO HEADER -->
     <section style="padding: calc(var(--nav-height) + var(--space-2xl)) 0 var(--space-xl) 0; background-color: var(--bg-surface-elevated);">
-      <div class="container text-center" style="max-width: 800px; margin: 0 auto;">
-        <span class="subheading">EDITORIAL JOURNAL</span>
-        <h1 class="heading-xl">BOTANICAL ARTICLES</h1>
+      <div class="container text-center" style="max-width: 900px; margin: 0 auto;">
+        <span class="subheading">EDITORIAL JOURNAL & DESIGN DISPATCHES</span>
+        <h1 class="page-hero-title">BOTANICAL ARTICLES</h1>
         <p class="body-lead" style="margin-top: var(--space-md);">
-          Architectural guides, horticultural advice, and smart irrigation insights for living above the city.
+          Architectural guides, horticultural breakthroughs, and smart irrigation strategies for living above the city.
         </p>
       </div>
     </section>
 
-    <!-- BLOG GRID -->
+    <!-- BLOG CONTENT SECTION -->
     <section style="padding: var(--space-3xl) 0;">
       <div class="container">
-        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--space-xl);">
+
+        <!-- CATEGORY FILTER TABS -->
+        <div class="filter-tab-bar" id="blog-category-filters">
+          <button class="filter-tab-btn active" data-filter="all">All Articles (10)</button>
+          <button class="filter-tab-btn" data-filter="plants">Plant Selection</button>
+          <button class="filter-tab-btn" data-filter="design">Design Trends</button>
+          <button class="filter-tab-btn" data-filter="engineering">Engineering</button>
+          <button class="filter-tab-btn" data-filter="sustainability">Sustainability</button>
+          <button class="filter-tab-btn" data-filter="lifestyle">Urban Living</button>
+        </div>
+
+        <!-- FEATURED EDITORIAL CASE STUDY SHOWCASE -->
+        <div class="featured-editorial-card blog-item" data-category="engineering design">
+          <div class="editorial-card-inner">
+            
+            <!-- Visual Showcase Side with Floating Overlay Badges -->
+            <div class="editorial-image-wrap">
+              <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=1400&q=85" alt="Engineering a 3,500 SQ FT Sky Sanctuary on a 28th-Floor Coastal High-Rise" class="editorial-img">
+              
+              <!-- Gradient Scrim & Badges -->
+              <div class="editorial-image-overlay">
+                <div class="editorial-badge-pill">
+                  <span class="pulse-dot"></span>
+                  <span>EDITORIAL SPOTLIGHT</span>
+                </div>
+                <div class="editorial-meta-overlay">
+                  <span><i data-lucide="map-pin" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle;"></i> 28th Floor · Marina Skydeck</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Editorial Story & Architecture Specs Side -->
+            <div class="editorial-content-wrap">
+              
+              <div>
+                <!-- Meta Header -->
+                <div class="editorial-meta-header">
+                  <span class="editorial-category-tag">HIGH-RISE ENGINEERING</span>
+                  <span class="editorial-read-time"><i data-lucide="clock"></i> 8 MIN READ</span>
+                  <span class="editorial-date">AUG 28, 2026</span>
+                </div>
+
+                <!-- Main Headline -->
+                <h2 class="editorial-title">
+                  <a href="blog-single.html">Engineering a 3,500 SQ FT Sky Sanctuary on a 28th-Floor Coastal High-Rise</a>
+                </h2>
+
+                <!-- Lead Summary -->
+                <p class="editorial-excerpt">
+                  From aerodynamic wind-tunnel simulation tests to crane-hoisting 2-ton mature specimen olive trees across 90 meters, go behind the scenes of our most technically demanding rooftop living architecture installation to date.
+                </p>
+
+                <!-- Key Project Architectural Specs Grid -->
+                <div class="editorial-specs-grid">
+                  <div class="spec-cell">
+                    <span class="spec-label">Slab Elevation</span>
+                    <strong class="spec-value">28th Floor (95m)</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span class="spec-label">Living Area</span>
+                    <strong class="spec-value">3,500 SQ FT</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span class="spec-label">Specimen Flora</span>
+                    <strong class="spec-value">45 Mature Trees</strong>
+                  </div>
+                  <div class="spec-cell">
+                    <span class="spec-label">Water Efficiency</span>
+                    <strong class="spec-value">68% IoT Savings</strong>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Author & CTA Footer Bar -->
+              <div class="editorial-footer">
+                <div class="editorial-author-chip">
+                  <div class="author-avatar-wrap">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=140&q=80" alt="Ananya Rao">
+                  </div>
+                  <div>
+                    <strong class="author-name">Ananya Rao</strong>
+                    <span class="author-role">Principal Landscape Architect</span>
+                  </div>
+                </div>
+
+                <a href="blog-single.html" class="btn btn-primary editorial-cta-btn">
+                  <span>READ FULL CASE STUDY</span>
+                  <i data-lucide="arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- BLOG GRID -->
+        <div class="blog-articles-grid" id="blog-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--space-xl);">
           
           <!-- Article 1 -->
-          <article class="blog-card">
-            <div style="height: 240px; overflow: hidden;">
+          <article class="blog-card blog-item" data-category="plants">
+            <div style="height: 240px; overflow: hidden; position: relative;">
               <img src="https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=800&q=80" alt="Best Plants for Rooftops" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
-            <div style="padding: var(--space-lg);">
+            <div style="padding: var(--space-lg); display: flex; flex-direction: column; flex-grow: 1;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs);">
                 <span class="badge">PLANT SELECTION</span>
-                <span class="body-sm">AUG 10, 2026</span>
+                <span class="body-sm">AUG 24, 2026</span>
               </div>
-              <h3 class="heading-md" style="margin-bottom: var(--space-xs);">Best Plants for High-Wind Rooftops</h3>
-              <p class="body-sm" style="margin-bottom: var(--space-md);">How to choose wind-resistant foliage that thrives in direct solar heat without drying out.</p>
-              <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              <h3 class="heading-md" style="margin-bottom: var(--space-xs); font-size: 1.35rem;">Best Plants for High-Wind Rooftops & Solar Heat</h3>
+              <p class="body-sm" style="margin-bottom: var(--space-md); flex-grow: 1;">How to choose wind-resistant, drought-hardy foliage that thrives in direct solar exposure without drying out.</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+                <span class="body-sm" style="font-size: 0.8rem;"><i data-lucide="clock" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;"></i> 5 min read</span>
+                <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              </div>
             </div>
           </article>
 
           <!-- Article 2 -->
-          <article class="blog-card">
-            <div style="height: 240px; overflow: hidden;">
+          <article class="blog-card blog-item" data-category="design">
+            <div style="height: 240px; overflow: hidden; position: relative;">
               <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80" alt="Modern Terrace Garden Ideas" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
-            <div style="padding: var(--space-lg);">
+            <div style="padding: var(--space-lg); display: flex; flex-direction: column; flex-grow: 1;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs);">
                 <span class="badge">DESIGN TRENDS</span>
-                <span class="body-sm">AUG 02, 2026</span>
+                <span class="body-sm">AUG 20, 2026</span>
               </div>
-              <h3 class="heading-md" style="margin-bottom: var(--space-xs);">Modern Terrace Outdoor Lounges</h3>
-              <p class="body-sm" style="margin-bottom: var(--space-md);">Integrating teak decking, pergolas, and warm ambient LED lighting for evening entertaining.</p>
-              <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              <h3 class="heading-md" style="margin-bottom: var(--space-xs); font-size: 1.35rem;">Modern Terrace Outdoor Lounges: Teak & Ambient LED</h3>
+              <p class="body-sm" style="margin-bottom: var(--space-md); flex-grow: 1;">Integrating custom teak decking, motorized pergolas, and warm ambient strip lighting for evening sky lounges.</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+                <span class="body-sm" style="font-size: 0.8rem;"><i data-lucide="clock" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;"></i> 6 min read</span>
+                <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              </div>
             </div>
           </article>
 
           <!-- Article 3 -->
-          <article class="blog-card">
-            <div style="height: 240px; overflow: hidden;">
-              <img src="https://tse1.mm.bing.net/th/id/OIP.4bifRrXukP3-yxvUX6-MrAAAAA?r=0&w=450&h=295&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Smart Irrigation Guide" style="width: 100%; height: 100%; object-fit: cover;">
+          <article class="blog-card blog-item" data-category="engineering">
+            <div style="height: 240px; overflow: hidden; position: relative;">
+              <img src="https://images.unsplash.com/photo-1563298723-dcfebaa392e3?auto=format&fit=crop&w=800&q=80" alt="Smart Irrigation Guide" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
-            <div style="padding: var(--space-lg);">
+            <div style="padding: var(--space-lg); display: flex; flex-direction: column; flex-grow: 1;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs);">
                 <span class="badge">ENGINEERING</span>
-                <span class="body-sm">JUL 28, 2026</span>
+                <span class="body-sm">AUG 15, 2026</span>
               </div>
-              <h3 class="heading-md" style="margin-bottom: var(--space-xs);">Smart Drip Irrigation Master Guide</h3>
-              <p class="body-sm" style="margin-bottom: var(--space-md);">Automating rooftop moisture delivery to save water while maintaining 100% plant vitality.</p>
-              <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              <h3 class="heading-md" style="margin-bottom: var(--space-xs); font-size: 1.35rem;">Smart Drip Irrigation Master Guide: Saving 65% Water</h3>
+              <p class="body-sm" style="margin-bottom: var(--space-md); flex-grow: 1;">Automating rooftop moisture delivery via IoT soil probes to save water while maintaining 100% plant vitality.</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+                <span class="body-sm" style="font-size: 0.8rem;"><i data-lucide="clock" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;"></i> 7 min read</span>
+                <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 4 -->
+          <article class="blog-card blog-item" data-category="design">
+            <div style="height: 240px; overflow: hidden; position: relative;">
+              <img src="assets/images/vertical_garden_service3.jpg" alt="Living Green Walls Architecture" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: var(--space-lg); display: flex; flex-direction: column; flex-grow: 1;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs);">
+                <span class="badge">DESIGN TRENDS</span>
+                <span class="body-sm">AUG 11, 2026</span>
+              </div>
+              <h3 class="heading-md" style="margin-bottom: var(--space-xs); font-size: 1.35rem;">Vertical Living Walls: Pocket Hydro-Systems for Penthouses</h3>
+              <p class="body-sm" style="margin-bottom: var(--space-md); flex-grow: 1;">Transforming blank exterior masonry into lush vertical tapestries that improve acoustic privacy and air quality.</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+                <span class="body-sm" style="font-size: 0.8rem;"><i data-lucide="clock" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;"></i> 4 min read</span>
+                <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 5 -->
+          <article class="blog-card blog-item" data-category="sustainability">
+            <div style="height: 240px; overflow: hidden; position: relative;">
+              <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=800&q=80" alt="Thermal Cooling Rooftop" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: var(--space-lg); display: flex; flex-direction: column; flex-grow: 1;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs);">
+                <span class="badge">SUSTAINABILITY</span>
+                <span class="body-sm">AUG 06, 2026</span>
+              </div>
+              <h3 class="heading-md" style="margin-bottom: var(--space-xs); font-size: 1.35rem;">Thermal Cooling: How Green Roofs Cut HVAC Bills by 25%</h3>
+              <p class="body-sm" style="margin-bottom: var(--space-md); flex-grow: 1;">Empirical data showing how vegetative shade and substrate insulation reduce building surface heat by up to 14°C.</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+                <span class="body-sm" style="font-size: 0.8rem;"><i data-lucide="clock" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;"></i> 6 min read</span>
+                <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 6 -->
+          <article class="blog-card blog-item" data-category="lifestyle">
+            <div style="height: 240px; overflow: hidden; position: relative;">
+              <img src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=80" alt="Farm to table urban herbs" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: var(--space-lg); display: flex; flex-direction: column; flex-grow: 1;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs);">
+                <span class="badge">URBAN LIVING</span>
+                <span class="body-sm">JUL 30, 2026</span>
+              </div>
+              <h3 class="heading-md" style="margin-bottom: var(--space-xs); font-size: 1.35rem;">The Farm-to-Fork Sky Kitchen: Organic Herbs at 200 Feet</h3>
+              <p class="body-sm" style="margin-bottom: var(--space-md); flex-grow: 1;">A complete beginner's handbook for cultivating rosemary, basil, cherry tomatoes, and mint on high-rise balconies.</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+                <span class="body-sm" style="font-size: 0.8rem;"><i data-lucide="clock" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;"></i> 5 min read</span>
+                <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 7 -->
+          <article class="blog-card blog-item" data-category="engineering">
+            <div style="height: 240px; overflow: hidden; position: relative;">
+              <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=800&q=80" alt="Structural Load and Waterproofing" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: var(--space-lg); display: flex; flex-direction: column; flex-grow: 1;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs);">
+                <span class="badge">ENGINEERING</span>
+                <span class="body-sm">JUL 22, 2026</span>
+              </div>
+              <h3 class="heading-md" style="margin-bottom: var(--space-xs); font-size: 1.35rem;">Structural Dead-Load & Waterproof Membranes Explained</h3>
+              <p class="body-sm" style="margin-bottom: var(--space-md); flex-grow: 1;">Everything homeowners must understand about slab weight capacities, root barrier films, and drainage slopes.</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+                <span class="body-sm" style="font-size: 0.8rem;"><i data-lucide="clock" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;"></i> 8 min read</span>
+                <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 8 -->
+          <article class="blog-card blog-item" data-category="design">
+            <div style="height: 240px; overflow: hidden; position: relative;">
+              <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=800&q=80" alt="Zen Minimalist Terrace" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: var(--space-lg); display: flex; flex-direction: column; flex-grow: 1;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs);">
+                <span class="badge">DESIGN TRENDS</span>
+                <span class="body-sm">JUL 16, 2026</span>
+              </div>
+              <h3 class="heading-md" style="margin-bottom: var(--space-xs); font-size: 1.35rem;">Zen Minimalism in the Sky: Japanese Bamboo & Basalt</h3>
+              <p class="body-sm" style="margin-bottom: var(--space-md); flex-grow: 1;">How raked white granite gravel, dwarf black bamboo, and stone water basins foster restorative contemplation.</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+                <span class="body-sm" style="font-size: 0.8rem;"><i data-lucide="clock" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;"></i> 5 min read</span>
+                <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 9 -->
+          <article class="blog-card blog-item" data-category="sustainability plants">
+            <div style="height: 240px; overflow: hidden; position: relative;">
+              <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80" alt="Native Pollinator Pathways" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div style="padding: var(--space-lg); display: flex; flex-direction: column; flex-grow: 1;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-xs);">
+                <span class="badge">SUSTAINABILITY</span>
+                <span class="body-sm">JUL 09, 2026</span>
+              </div>
+              <h3 class="heading-md" style="margin-bottom: var(--space-xs); font-size: 1.35rem;">Native Pollinator Pathways: Inviting Honeybees to High Rises</h3>
+              <p class="body-sm" style="margin-bottom: var(--space-md); flex-grow: 1;">Selecting flowering nectar flora that support local pollinator colonies without creating pest nuisances.</p>
+              <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: var(--space-sm);">
+                <span class="body-sm" style="font-size: 0.8rem;"><i data-lucide="clock" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle; margin-right: 4px;"></i> 4 min read</span>
+                <a href="blog-single.html" class="btn btn-underline">READ ARTICLE</a>
+              </div>
             </div>
           </article>
 
         </div>
+
+        <!-- DISPATCH NEWSLETTER BOX -->
+        <div class="dispatch-box">
+          <span class="subheading" style="color: var(--color-accent);">MONTHLY ARCHITECTURAL DISPATCH</span>
+          <h2 class="heading-lg" style="color: #F1F4EA; margin-top: var(--space-xs);">Stay Ahead in Botanical Architecture</h2>
+          <p class="body-lead" style="color: #B5C7BB; max-width: 600px; margin: var(--space-sm) auto 0 auto;">
+            Receive curated plant care seasonal guides, high-rise engineering breakthroughs, and private case studies.
+          </p>
+          <form class="dispatch-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Botanical Dispatch!');">
+            <input type="email" placeholder="Enter your email address..." class="form-input" style="background-color: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.25); color: #fff; flex-grow: 1;" required>
+            <button type="submit" class="btn btn-primary" style="background-color: var(--color-accent); color: var(--color-primary); flex-shrink: 0; font-weight: 700;">SUBSCRIBE</button>
+          </form>
+        </div>
+
       </div>
     </section>
   </main>
+
+  <script>
+    // Blog category tab filter logic
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterButtons = document.querySelectorAll('#blog-category-filters .filter-tab-btn');
+      const articles = document.querySelectorAll('.blog-item');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filterValue = btn.getAttribute('data-filter');
+
+          articles.forEach(article => {
+            const categories = article.getAttribute('data-category') || '';
+            if (filterValue === 'all' || categories.includes(filterValue)) {
+              article.style.display = '';
+            } else {
+              article.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
 
   <!-- GLOBAL FOOTER -->
   <footer class="site-footer">
@@ -144,7 +406,7 @@
         <!-- Brand -->
         <div>
           <a href="index.html" class="brand-logo" style="color: #F1F4EA; margin-bottom: var(--space-md);">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sprout"><path d="M7 20h10"></path><path d="M10 20c5.5-1.25 6-10 6-10s-5.5.5-8 5.5c-2.5 5 2 4.5 2 4.5z"></path><path d="M10 20c-1-3-3-4-3-4s1.5-1 3-1c1.5 0 3 1.5 3 1.5"></path></svg>
+            <img src="assets/images/logo.png" alt="Verdant Terrace Logo" class="brand-logo-img">
             <span>VERDANT</span>
           </a>
           <p class="body-sm" style="color: #B5C7BB; max-width: 280px;">

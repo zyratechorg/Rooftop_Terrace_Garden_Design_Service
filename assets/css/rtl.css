@@ -34,10 +34,12 @@
 }
 
 /* Service row direction adjustment */
-[dir="rtl"] .service-row:nth-child(even) {
-  direction: ltr;
+[dir="rtl"] .service-row {
+  direction: rtl;
+  text-align: right;
 }
-[dir="rtl"] .service-row:nth-child(even) .service-content {
+[dir="rtl"] .service-row .service-content {
+  text-align: right;
   direction: rtl;
 }
 
